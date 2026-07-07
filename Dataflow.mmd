@@ -1,0 +1,14 @@
+flowchart TD
+    A[ข้อความจาก Email / LINE Web] --> B[Content Extraction]
+    B --> C[Text Preprocessing]
+    C --> D[Thai Tokenization]
+    D --> E[Unicode Normalization]
+    E --> F[Obfuscation Feature Extraction]
+    F --> G[ML / Transformer Model]
+    G --> H[Risk Scoring Engine]
+    H --> I[Prediction Result]
+    I --> J[แสดงผลบน Browser Extension]
+
+    H --> K[Logging & Feedback]
+    K --> L[Dataset Improvement]
+    L --> M[Model Retraining]

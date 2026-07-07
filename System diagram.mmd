@@ -1,0 +1,24 @@
+flowchart TD
+    U[User / ผู้ใช้] --> WB[Web Browser Extension]
+    U --> LINE[LINE OA / LIFF]
+
+    WB --> IN[Input Collector]
+    LINE --> IN
+
+    IN --> PRE[Preprocessing Module<br/>Text Cleaning / URL Extraction / Unicode Normalization / Obfuscation Handling]
+
+    PRE --> FE[Feature Extraction<br/>Keyword, URL Pattern, Text Embedding, Obfuscation Features]
+
+    FE --> ML[ML / NLP Scam Detection Model<br/>Thai Scam & Phishing Classifier]
+
+    ML --> SCORE[Risk Scoring Module<br/>Low / Medium / High Risk]
+
+    SCORE --> EX[Explanation Module<br/>เหตุผลที่ระบบมองว่าน่าสงสัย]
+
+    EX --> OUT[User Alert<br/>แสดงผลเตือนผู้ใช้]
+
+    OUT --> WB
+    OUT --> LINE
+
+    SCORE --> DB[(Database)]
+    DB --> DASH[Admin Dashboard / Evaluation<br/>ดูสถิติและผลการตรวจสอบ]

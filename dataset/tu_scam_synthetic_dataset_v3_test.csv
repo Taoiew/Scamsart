@@ -1,0 +1,701 @@
+﻿id,text,label,category,source_type,risk_score_expected,language_style,platform,has_url,has_phone,has_bank,has_otp,has_money,has_urgency,has_reward,has_job,text_length,noise_type,expected_reason
+V3-06366,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน 🚨💬,suspicious,job_risk,synthetic_v3,0.49,formal,Discord,0,0,0,0,1,0,0,1,52,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05223,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบชที่ [URL],scam,fake_scholarship,synthetic_v3,0.97,casual,SMS,1,0,0,0,1,1,1,0,50,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02305,สมัครงาน part-time online จ่ายค่าสมัครก่อน 500 แล้วเริ่มงานได้เลย now,scam,job_scam,synthetic_v3,0.91,short_message,IG DM,0,0,0,0,0,1,0,1,69,thai_english_mix,มีคำเร่งเร้า; มีบริบทสมัครงาน/รายได้
+V3-01317,มีใครขายชีท MA211 บ้างครับ 🥺👍,normal,tu_general,synthetic_v3,0.09,casual,IG DM,0,0,0,0,0,0,0,0,29,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01440,ขายหนังสือ SC135 มือสอง นัดรับ โรงอาหารกลาง ได้,normal,tu_marketplace,synthetic_v3,0.07,casual,Discord,0,0,0,0,0,0,0,0,47,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01155,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ 🙏👍,suspicious,phishing_risk,synthetic_v3,0.62,emoji,IG DM,1,0,0,0,0,0,0,0,51,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03377,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ 💬🔥,scam,tu_scam,synthetic_v3,0.88,thai_english_mix,Web Form,0,0,0,0,1,1,0,0,49,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01760,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน DM me inbox ได้,suspicious,job_risk,synthetic_v3,0.57,casual,Discord,0,0,0,0,1,0,0,1,65,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02513, แอดมินคณะขอค่าจองสิทธิ์สอบ  โอนมาที่  xxx-x-xxxxx-x  ภายในวันนี้ ,scam,tu_scam,synthetic_v3,0.99,slang,Facebook Group,0,0,1,0,1,1,0,0,66,spacing_noise,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06605,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม pls ทัก DM,suspicious,marketplace_risk,synthetic_v3,0.69,emoji,Facebook Group,0,0,0,0,0,0,0,0,50,thai_english_mix,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01548,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย 💸,normal,tu_marketplace,synthetic_v3,0.26,short_message,Discord,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01580,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 💬📌,suspicious,job_risk,synthetic_v3,0.49,formal,Facebook Group,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06929,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล ✨ inbox ได้,suspicious,tu_scam_risk,synthetic_v3,0.56,short_message,TU Marketplace,0,0,0,0,1,1,1,0,48,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01739,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.19,short_message,Discord,0,0,0,0,0,0,0,0,62,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01291,รับทุนการศึกษาเร่งด่วน  กรอกข้อมูลและเลขบัญชีที่  tu-form.example.invalid,scam,fake_scholarship,synthetic_v3,0.85,emoji,SMS,1,0,1,0,1,1,1,0,73,spacing_noise,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02571,ส่งรหัส OTP มาให้แอดมินเพื่อยืนยันตัวตนก่อนรับเงินคืน pls,scam,otp,synthetic_v3,0.87,thai_english_mix,X/Twitter,0,0,0,1,1,0,1,0,57,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02744, รหัสยืนยันถูกส่งไปแล้ว  กรุณาแจ้งรหัสภายใน  5  นาที ,scam,otp,synthetic_v3,0.81,formal,Discord,0,0,0,1,0,1,0,0,53,spacing_noise,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-02088,นัดรับหน้า SC3 ได้ครับ สะดวกช่วงเย็น ส่งในกลุ่มได้เลย,normal,tu_marketplace,synthetic_v3,0.26,short_message,IG DM,0,0,0,0,0,0,0,0,53,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04488,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม 🥺😅,suspicious,otp_risk,synthetic_v3,0.52,emoji,Web Form,0,0,0,1,0,0,0,0,41,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02214,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 🥺✅,suspicious,tu_scam_risk,synthetic_v3,0.73,short_message,Facebook Group,0,0,0,0,1,0,0,0,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01036,รีบโอนก่อนนะ เหลือคนเดียวแล้ว ⚠️‼️,suspicious,marketplace_risk,synthetic_v3,0.58,short_message,Facebook Group,0,0,0,0,1,1,0,0,34,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04934,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม ok?,suspicious,otp_risk,synthetic_v3,0.6,thai_english_mix,Web Form,0,0,0,1,0,0,0,0,42,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04990,มีใครขายชีท CS254 บ้างครับบบ line: @fakeid,normal,tu_general,synthetic_v3,0.03,slang,LINE,0,0,0,0,0,0,0,0,42,repeat_chars,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06335,งานออนไลน์ได้เงินวันละ 3000 ไม่ต้องสัมภาษณ์ สมัครด่วน 🚨,scam,job_scam,synthetic_v3,0.97,formal,Discord,0,0,0,0,1,1,0,1,55,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-06185,โปรไฟล์ใหม่มาก แต่บอกว่าเป็นเจ้าหน้าที่มหาลัย ✨💬,suspicious,impersonation_risk,synthetic_v3,0.54,short_message,SMS,0,0,0,0,0,0,0,0,48,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04948,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ verify pls,suspicious,phishing_risk,synthetic_v3,0.5,formal,TU Marketplace,1,0,0,1,0,0,0,0,59,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00173,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ ✨🥺 inbox ได้,suspicious,tu_scam_risk,synthetic_v3,0.56,formal,SMS,0,0,0,0,1,0,0,0,60,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02211,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ bit.ly/example_fake เพื่อรับของ ✨,scam,delivery_scam,synthetic_v3,0.89,short_message,Facebook Group,1,0,0,0,0,0,0,0,67,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-04581,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ พร้อมเพย์ 08x-xxx-xxxx ภายในวันนี้ ‼️💸,scam,tu_scam,synthetic_v3,0.9,short_message,Web Form,0,1,1,0,1,1,0,0,74,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04212,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย 🔥 line: @fakeid,normal,tu_marketplace,synthetic_v3,0.06,thai_english_mix,Email,0,0,0,0,0,0,0,0,63,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03013,ประกาศจากคณะให้กรอกแบบประเมินรายวิชาในระบบทางการ 💸🥺,normal,admin_real,synthetic_v3,0.27,emoji,Email,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00823,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 🥺🚨,suspicious,marketplace_risk,synthetic_v3,0.6,thai_english_mix,TU Marketplace,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05153,กรุณายืนยัน OTP เพื่อปลดล็อกบัญชีทันที 🥺💬,scam,otp,synthetic_v3,0.9,slang,Web Form,0,0,1,1,0,1,0,0,41,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-00621,มีใครขายชีท CS254 บ้างคับ,normal,tu_general,synthetic_v3,0.15,casual,Discord,0,0,0,0,0,0,0,0,25,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06302,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ tu-form.example.invalid inbox ได้,scam,fake_scholarship,synthetic_v3,0.95,formal,Web Form,1,0,1,0,1,1,1,0,81,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00899,นัดรับหน้า ประตูเชียงราก ได้ครับ สะดวกช่วงเย็น 📌,normal,tu_marketplace,synthetic_v3,0.29,slang,Email,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02324,ของถูกมาก แต่ต้องจองภายในวันนี้ 📌🙏,suspicious,marketplace_risk,synthetic_v3,0.6,emoji,TU Marketplace,0,0,0,0,0,1,0,0,34,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02336,สมัครงาน part-time online จ่ายค่าสมัครก่อน 1500 แล้วเริ่มงานได้เลย ✨,scam,job_scam,synthetic_v3,0.89,emoji,IG DM,0,0,0,0,0,0,0,1,68,emoji,มีบริบทสมัครงาน/รายได้
+V3-06017,มีลิงก์ Google Meet สำหรับประชุมไหมครับบบ ทัก DM,normal,meeting,synthetic_v3,0.27,slang,X/Twitter,1,0,0,0,0,0,0,0,48,repeat_chars,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03222,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง 💸👍,normal,tu_marketplace,synthetic_v3,0.26,casual,X/Twitter,0,0,0,0,0,0,0,0,42,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03579,ส่งรหัส OTP มาให้แอดมินเพื่อยืนยันตัวตนก่อนรับเงินคืน 🔥✅,scam,otp,synthetic_v3,0.86,formal,Email,0,0,0,1,1,0,1,0,56,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03362,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ ✅😅,normal,tu_marketplace,synthetic_v3,0.08,formal,SMS,0,0,1,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02134,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม ✨,suspicious,otp_risk,synthetic_v3,0.52,formal,Discord,0,0,0,1,0,0,0,0,40,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03161,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 70 บาท มีสัมภาษณ์หน้าร้าน line: @fakeid,normal,tu_job_real,synthetic_v3,0.22,emoji,Email,0,0,0,0,1,0,0,1,79,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01564,ขายหนังสือ  CS332  มือสอง  นัดรับ  หอสมุดป๋วย  ได้,normal,tu_marketplace,synthetic_v3,0.15,short_message,IG DM,0,0,0,0,0,0,0,0,50,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03741,ขอแนวข้อสอบ CS251 หน่อยครับ DM me,normal,tu_general,synthetic_v3,0.09,emoji,TU Marketplace,0,0,0,0,0,0,0,0,33,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02067,ส่งเลขบชมา เดี๋ยวโอนค่าหนังสือให้คับ,normal,tu_marketplace,synthetic_v3,0.29,formal,TU Marketplace,0,0,0,0,1,0,0,0,36,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03253,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ example.invalid/verify 🚨✨,scam,phishing,synthetic_v3,0.8,short_message,TU Marketplace,1,0,1,1,0,1,0,0,67,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-05837,ส่งรหัส OTP มาให้แอดมินเพื่อยืนยันตัวตนก่อนรับเงินคืน 🚨 inbox ได้,scam,otp,synthetic_v3,0.96,casual,Facebook Group,0,0,0,1,1,0,1,0,65,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05748,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ tu-form.example.invalid ✨💸 ทัก DM,scam,phishing,synthetic_v3,0.96,formal,TU Marketplace,1,0,1,1,0,1,0,0,75,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-04987,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ 🙏💬,normal,tu_general,synthetic_v3,0.18,formal,Facebook Group,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02179,คลิกลิ้งนี้เพื่อยืนยัันบัญชีนักศึกษา example.invalid/verify,scam,phishing,synthetic_v3,0.9,short_message,LINE,1,0,1,1,0,0,0,0,59,typo,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-06769,ขอแนวข้อสอบ EL171 หน่อยครับ ✅,normal,tu_general,synthetic_v3,0.14,casual,LINE,0,0,0,0,0,0,0,0,29,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02863,โอนมัดจำค่าหอ 100 บาทได้ไหมครับ 🔥🙏,normal,tu_marketplace,synthetic_v3,0.18,short_message,Discord,0,0,0,0,1,0,0,0,34,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00241,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล inbox ได้,scam,marketplace_scam,synthetic_v3,0.91,thai_english_mix,IG DM,0,0,0,0,1,0,0,0,55,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03713,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา example.invalid/verify 💸 ทัก DM,scam,phishing,synthetic_v3,0.88,casual,Discord,1,0,1,1,0,0,0,0,68,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-00687,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 💬💸,suspicious,marketplace_risk,synthetic_v3,0.46,formal,X/Twitter,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03063,มีใครขายชีท CS332 บ้างครับ 💸✨,normal,tu_general,synthetic_v3,0.18,short_message,Facebook Group,0,0,0,0,0,0,0,0,29,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02433,โอนมัดจำค่าหอ 1500 บาทได้ไหมครับ 👍😅,normal,tu_marketplace,synthetic_v3,0.14,emoji,IG DM,0,0,0,0,1,0,0,0,35,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02137,รีบโอนก่อนนะ เหลือคนเดียวแล้ว ⚠️,suspicious,marketplace_risk,synthetic_v3,0.54,emoji,X/Twitter,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01756,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล ✨,suspicious,tu_scam_risk,synthetic_v3,0.6,formal,Facebook Group,0,0,0,0,1,1,1,0,38,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03957,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 🙏😅,suspicious,tu_scam_risk,synthetic_v3,0.65,short_message,SMS,0,0,0,0,1,0,0,0,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05843,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล ⚠️💸 line: @fakeid,suspicious,tu_scam_risk,synthetic_v3,0.74,thai_english_mix,LINE,0,0,0,0,1,1,1,0,54,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03985,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 👍🙏,scam,marketplace_scam,synthetic_v3,0.91,emoji,Discord,0,0,0,0,1,0,0,0,48,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03088,กรุณายืนยัน OTP เพื่อปลดล็อกบัญชีทันที 🔥,scam,otp,synthetic_v3,0.82,formal,SMS,0,0,1,1,0,1,0,0,40,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-04047,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย inbox ได้,normal,tu_marketplace,synthetic_v3,0.27,emoji,X/Twitter,0,0,0,0,0,0,0,0,57,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04210,หาคนช่วยงานอีเวนต์ในมอ มีรายละเอียดงานและสถานที่ชัดเจน 🙏,normal,tu_job_real,synthetic_v3,0.14,emoji,Discord,0,0,0,0,0,0,0,1,56,emoji,มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05029,ระบบ TU แจ้งเตือน ให้ update password ผ่าน forms.example.invalid/fake ด่วน ‼️⚠️ line: @fakeid,scam,phishing,synthetic_v3,0.97,thai_english_mix,TU Marketplace,1,0,0,0,0,1,0,0,93,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06220,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา forms.example.invalid/fake DM me ส่งในกลุ่มได้เลย,scam,phishing,synthetic_v3,0.87,emoji,Web Form,1,0,1,0,0,0,0,0,86,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์
+V3-02157,โอนมัดจำค่าหอ  1000  บาทได้ไหมครับ,normal,tu_marketplace,synthetic_v3,0.22,emoji,IG DM,0,0,0,0,1,0,0,0,34,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00782,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 📌💬,suspicious,marketplace_risk,synthetic_v3,0.73,slang,Web Form,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02639,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 🚨🥺,normal,meeting,synthetic_v3,0.11,casual,Discord,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01228,หอพักแถวเชียงรากเดือนละไม่เกิน 3500 มีแนะนำไหม verify pls,normal,tu_general,synthetic_v3,0.2,formal,SMS,0,0,0,1,0,0,0,0,57,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05115,คุณได้รับสิทธิ์ทุนพิเศษ โอนนค่าดำเนินการ 1500 บาทก่อนรับทุน,scam,fake_scholarship,synthetic_v3,0.87,short_message,Facebook Group,0,0,0,0,1,0,1,0,59,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02731,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ forms.example.invalid/fake เพื่อรับของ ✅,scam,delivery_scam,synthetic_v3,0.94,emoji,TU Marketplace,1,0,0,0,0,0,0,0,74,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-01080,job online รายได้สูง ไม่ต้องมีประสบการณ์ โอนค่าประกันก่อนเริ่มงาน ASAP,scam,job_scam,synthetic_v3,0.94,formal,TU Marketplace,0,0,0,0,1,0,0,1,70,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-01624,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 80 บาท มีสัมภาษณ์หน้าร้าน DM me inbox ได้,normal,tu_job_real,synthetic_v3,0.13,emoji,Discord,0,0,0,0,1,0,0,1,81,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05508,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที 😅📌,scam,otp,synthetic_v3,0.97,emoji,X/Twitter,0,0,0,1,0,1,0,0,51,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-05492,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ now ส่งในกลุ่มได้เลย,suspicious,phishing_risk,synthetic_v3,0.73,thai_english_mix,Email,0,0,0,0,0,1,0,0,63,thai_english_mix,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04278,ระบบ TU แจ้งเตือน ให้ update password ผ่าน bit.ly/example_fake ด่วน 💸👍,scam,phishing,synthetic_v3,0.88,casual,TU Marketplace,1,0,0,0,0,1,0,0,70,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00520,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย ✅💬,normal,tu_marketplace,synthetic_v3,0.11,emoji,Facebook Group,0,0,0,0,0,0,0,0,50,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02971,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ 🚨 inbox ได้,scam,tu_scam,synthetic_v3,0.96,emoji,IG DM,0,0,0,0,1,1,0,0,58,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01829,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ verify pls,suspicious,phishing_risk,synthetic_v3,0.54,casual,SMS,0,0,0,1,0,1,0,0,53,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03591,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 📌🙏 line: @fakeid,suspicious,job_risk,synthetic_v3,0.49,emoji,Facebook Group,0,0,0,0,1,0,0,1,65,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03748,อาจารย์ส่ง link zoom ใน classroom แล้วนะ ทัก DM,normal,meeting,synthetic_v3,0.14,emoji,SMS,1,0,0,0,0,0,0,0,47,none,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03951,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา example.invalid/verify ✨⚠️,scam,refund_scam,synthetic_v3,0.84,slang,X/Twitter,1,0,0,1,1,0,1,0,64,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04216,มีลิงก์ Google Meet สำหรับประชุมไหมครับ 🚨,normal,meeting,synthetic_v3,0.29,thai_english_mix,TU Marketplace,1,0,0,0,0,0,0,0,41,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01528,งานออนไลน์ได้เงินวันละ 5000 ไม่ต้องสัมภาษณ์ สมัครด่วน 💬😅 inbox ได้,scam,job_scam,synthetic_v3,0.8,casual,X/Twitter,0,0,0,0,1,1,0,1,66,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-01026,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 🥺⚠️,normal,meeting,synthetic_v3,0.09,emoji,Email,1,0,0,0,0,0,0,0,44,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05664,Your account has been suspended verify now example.invalid/verify 💬🥺,scam,phishing,synthetic_v3,0.96,slang,SMS,1,0,0,1,0,1,0,0,68,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-03437,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 👍🚨,suspicious,job_risk,synthetic_v3,0.68,formal,Discord,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01716,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วนนน ไม่งั้นหมดสิทธิ์ ส่งในกลุ่มได้เลย,scam,tu_scam,synthetic_v3,0.92,slang,Facebook Group,0,0,0,0,1,1,0,0,65,repeat_chars,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01950,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ bit.ly/example_fake ✅🥺,scam,phishing,synthetic_v3,0.83,casual,Web Form,1,0,1,1,0,1,0,0,64,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-05804,สมัครงาน part-time online จ่ายค่าสมัครก่อน 1000 แล้วเริ่มงานได้เลย ⚠️🚨 line: @fakeid,scam,job_scam,synthetic_v3,0.92,casual,IG DM,0,0,0,0,0,0,0,1,84,emoji,มีบริบทสมัครงาน/รายได้
+V3-04374,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 🙏👍,scam,marketplace_scam,synthetic_v3,0.81,thai_english_mix,Facebook Group,0,0,0,0,1,0,0,0,48,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04234, โอนมัดจำค่าหอ  200  บาทได้ไหมครับ ,normal,tu_marketplace,synthetic_v3,0.03,formal,SMS,0,0,0,0,1,0,0,0,35,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06766, ของอยู่ต่างจังหวัด  โอนก่อนส่งเท่านั้น  ราคาพิเศษถึงวันนี้  ส่งในกลุ่มได้เลย,scam,marketplace_scam,synthetic_v3,0.93,emoji,Web Form,0,0,0,0,1,0,0,0,77,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02258,นัดรับหน้า บร.2 ได้ครับ สะดวกช่วงเย็น ok?,normal,tu_marketplace,synthetic_v3,0.13,slang,SMS,0,0,0,0,0,0,0,0,41,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00103,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ 📌🥺,normal,tu_general,synthetic_v3,0.11,short_message,TU Marketplace,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05528,ขอแนวข้อสอบ CS332 หน่อยครับ DM me,normal,tu_general,synthetic_v3,0.15,short_message,SMS,0,0,0,0,0,0,0,0,33,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00416,"งานออนไลน์ได้เงินวันละ 10,000 ไม่ต้องสัมภาษณ์ สมัครด่วน 💬🙏",scam,job_scam,synthetic_v3,0.88,short_message,Email,0,0,0,0,1,1,0,1,58,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-04291,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน 😅💬 line: @fakeid,suspicious,job_risk,synthetic_v3,0.74,emoji,IG DM,0,0,0,0,1,0,0,1,66,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03727,งานออนไลน์ได้เงินวันละ 8000 ไม่ต้องสัมภาษณ์ สมัครด่วน 🙏😅,scam,job_scam,synthetic_v3,0.87,emoji,Web Form,0,0,0,0,1,1,0,1,56,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-06234,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ pls line: @fakeid,normal,tu_general,synthetic_v3,0.28,short_message,Email,0,0,0,0,0,0,0,0,63,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03980,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 👍🔥 line: @fakeid,scam,marketplace_scam,synthetic_v3,0.87,slang,Email,0,0,1,0,1,0,0,0,60,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05782,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา example.invalid/verify ส่งในกลุ่มได้เลย,scam,phishing,synthetic_v3,0.85,thai_english_mix,Web Form,1,0,1,1,0,0,0,0,76,none,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-01990,หอพักแถวเชียงรากเดือนละไม่เกิน 4000 มีแนะนำไหม ⚠️🥺,normal,tu_general,synthetic_v3,0.18,thai_english_mix,X/Twitter,0,0,0,0,0,0,0,0,50,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06650,โอนมัดจำค่าหอ 1000 บาทได้ไหมครับ 👍,normal,tu_marketplace,synthetic_v3,0.3,short_message,TU Marketplace,0,0,0,0,1,0,0,0,34,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03474,วันนี้ห้องเรียน SC3 เปิดไหมครับ verify pls ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.02,thai_english_mix,TU Marketplace,0,0,0,1,0,0,0,0,59,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05033,วันนี้ห้องเรียน  SC3  เปิดไหมครับ line: @fakeid,normal,tu_general,synthetic_v3,0.2,slang,X/Twitter,0,0,0,0,0,0,0,0,47,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05549,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 300 บาทก่อนรับทุน 😅,scam,fake_scholarship,synthetic_v3,0.93,formal,Email,0,0,0,0,1,0,1,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00216, คุณได้รับสิทธิ์ทุนพิเศษ  โอนค่าดำเนินการ  1500  บาทก่อนรับทุน ,scam,fake_scholarship,synthetic_v3,0.84,thai_english_mix,SMS,0,0,0,0,1,0,1,0,63,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00993,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล 🔥✅,suspicious,tu_scam_risk,synthetic_v3,0.47,emoji,Discord,0,0,0,0,1,1,1,0,39,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01301,มีใครขายชีท CS254 บ้างครับ ⚠️ ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.28,formal,Email,0,0,0,0,0,0,0,0,46,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01282,ระบบ TU แจ้งเตือน ให้ update password ผ่าน [URL] ด่วน DM me,scam,phishing,synthetic_v3,0.98,slang,TU Marketplace,1,0,0,0,0,1,0,0,59,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-04822,วันนี้ห้องเรียน คณะวิทย์ เปิดไหมครับ 📌🚨,normal,tu_general,synthetic_v3,0.06,formal,TU Marketplace,0,0,0,0,0,0,0,0,39,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04870,หาคนช่วยงานอีเวนต์ในมอ มีรายละเอียดงานและสถานที่ชัดเจน ✅🙏,normal,tu_job_real,synthetic_v3,0.04,thai_english_mix,Discord,0,0,0,0,0,0,0,1,57,emoji,มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03945,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 👍💬,suspicious,marketplace_risk,synthetic_v3,0.62,short_message,Discord,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03958,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ ทัก DM,suspicious,phishing_risk,synthetic_v3,0.61,formal,IG DM,1,0,0,0,0,0,0,0,55,none,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02577,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ ✅,scam,tu_scam,synthetic_v3,0.95,emoji,Discord,0,0,0,0,1,1,0,0,48,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06645,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 😅✅,suspicious,tu_scam_risk,synthetic_v3,0.53,thai_english_mix,LINE,0,0,0,0,1,0,0,0,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03440,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา example.invalid/verify 🔥 ทัก DM,scam,phishing,synthetic_v3,0.83,short_message,Discord,1,0,1,1,0,0,0,0,68,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-02808,Your account has been suspended verify now tu-form.example.invalid 💸✅,scam,phishing,synthetic_v3,0.85,slang,Email,1,0,0,1,0,1,0,0,69,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00091,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท ⚠️,normal,tu_marketplace,synthetic_v3,0.1,casual,Discord,0,0,1,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02688,ขายหนังสือ CS251 มือสอง นัดรับ บร.2 ได้ verify pls,normal,tu_marketplace,synthetic_v3,0.18,thai_english_mix,X/Twitter,0,0,0,1,0,0,0,0,50,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00166, บัญชีคุณถูกระงับ  กรุณายืนยันตัวตนทันทีที่  bit.ly/example_fake ,scam,phishing,synthetic_v3,0.97,casual,LINE,1,0,1,1,0,1,0,0,65,spacing_noise,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00041,ใครเจอบัตรนักศึกษาที่  บร.2  ทักมาหน่อยครับ,normal,tu_general,synthetic_v3,0.24,casual,IG DM,0,0,0,0,0,0,0,0,43,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06968,ขอแนวข้อสอบ SC135 หน่อยคับ,normal,tu_general,synthetic_v3,0.2,slang,Web Form,0,0,0,0,0,0,0,0,26,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06152,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ ⚠️😅,suspicious,marketplace_risk,synthetic_v3,0.7,emoji,TU Marketplace,0,0,0,0,1,0,0,0,47,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05832,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ ✅‼️,suspicious,phishing_risk,synthetic_v3,0.53,casual,LINE,0,0,0,0,0,1,0,0,46,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01042,ขายหนังสือ MA211 มือสอง นัดรับ หน้าโดม ได้,normal,tu_marketplace,synthetic_v3,0.25,formal,Discord,0,0,0,0,0,0,0,0,42,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04195,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 🥺✨,scam,marketplace_scam,synthetic_v3,0.82,thai_english_mix,IG DM,0,0,1,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01464,งานออนไลน์ได้เงินวันละ 5000 ไม่ต้องสัมภาษณ์ สมัครด่วน 📌 ส่งในกลุ่มได้เลย,scam,job_scam,synthetic_v3,0.91,emoji,Email,0,0,0,0,1,1,0,1,72,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-04967,นัดรับหน้า SC3 ได้ครับ สะดวกช่วงเย็น 🔥,normal,tu_marketplace,synthetic_v3,0.29,casual,Facebook Group,0,0,0,0,0,0,0,0,38,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06383,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ 📌,normal,tu_marketplace,synthetic_v3,0.02,thai_english_mix,Facebook Group,0,0,1,0,1,0,0,0,42,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04725,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ example.invalid/verify เพื่อรับของ 👍,scam,delivery_scam,synthetic_v3,0.94,thai_english_mix,Web Form,1,0,0,1,0,0,0,0,70,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-05882,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 💬🔥,scam,marketplace_scam,synthetic_v3,0.84,formal,TU Marketplace,0,0,1,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00138,ขอแนวข้อสอบ EL171 หน่อยครับ now,normal,tu_general,synthetic_v3,0.29,slang,LINE,0,0,0,0,0,1,0,0,31,thai_english_mix,มีคำเร่งเร้า; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04634,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ tu-form.example.invalid ✅,scam,fake_scholarship,synthetic_v3,0.98,emoji,Web Form,1,0,1,0,1,1,1,0,73,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04592,ระบบ TU แจ้งเตือน ให้ update password ผ่าน bit.ly/example_fake ด่วน 🔥👍,scam,phishing,synthetic_v3,0.84,thai_english_mix,X/Twitter,1,0,0,0,0,1,0,0,70,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06596,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 📌✨,suspicious,marketplace_risk,synthetic_v3,0.63,short_message,SMS,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01790,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 500 บาทก่อนรับทุน inbox ได้,scam,fake_scholarship,synthetic_v3,0.97,thai_english_mix,IG DM,0,0,0,0,1,0,1,0,67,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01461,สมัครงาน part-time online จ่ายค่าสมัครก่อน 100 แล้วเริ่มงานได้เลย 🥺,scam,job_scam,synthetic_v3,0.92,formal,LINE,0,0,0,0,0,0,0,1,67,emoji,มีบริบทสมัครงาน/รายได้
+V3-06334,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา tu-form.example.invalid ⚠️,scam,phishing,synthetic_v3,0.83,casual,Email,1,0,1,0,0,0,0,0,63,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-02854, อ้างว่าเป็นรุ่นพี่คณะ  ขอให้โอนเงินช่วยจองสิทธิ์ ,suspicious,tu_scam_risk,synthetic_v3,0.55,slang,TU Marketplace,0,0,0,0,1,0,0,0,50,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03921,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท 👍💬,normal,tu_marketplace,synthetic_v3,0.22,thai_english_mix,Email,0,0,1,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04187,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม 📌,suspicious,otp_risk,synthetic_v3,0.48,emoji,LINE,0,0,0,1,0,0,0,0,40,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04963,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 💸,normal,meeting,synthetic_v3,0.28,emoji,Facebook Group,1,0,0,0,0,0,0,0,42,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03010, ของอยู่ต่างจังหวัด  โอนก่อนส่งเท่านั้น  ราคาพิเศษถึงวันนี้ ,scam,marketplace_scam,synthetic_v3,0.91,thai_english_mix,Web Form,0,0,0,0,1,0,0,0,60,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06507,ระบบ TU แจ้งเตือน ให้ update password ผ่าน forms.example.invalid/fake ด่วน ✨👍,scam,phishing,synthetic_v3,0.95,thai_english_mix,TU Marketplace,1,0,0,0,0,1,0,0,77,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06428,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล now,scam,marketplace_scam,synthetic_v3,0.85,emoji,TU Marketplace,0,0,0,0,1,1,0,0,49,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00085,นัดรับหน้า บร.2 ได้ครับ สะดวกช่วงเย็น 😅🙏,normal,tu_marketplace,synthetic_v3,0.17,thai_english_mix,X/Twitter,0,0,0,0,0,0,0,0,40,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05067,ราคาถูกกว่าปกติมาก แต่ไม่ให้วิดีโอคอลดูของ 🔥😅,suspicious,marketplace_risk,synthetic_v3,0.62,short_message,TU Marketplace,0,0,0,0,0,0,0,0,45,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01532,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 🙏⚠️,suspicious,job_risk,synthetic_v3,0.53,slang,X/Twitter,0,0,0,0,1,0,0,1,52,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00787,ระบบ TU แจ้งเตือน ให้ update password ผ่าน bit.ly/example_fake ด่วน ‼️,scam,phishing,synthetic_v3,0.86,thai_english_mix,Email,1,0,0,0,0,1,0,0,70,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06867,Your account has been suspended verify now forms.example.invalid/fake DM me,scam,phishing,synthetic_v3,0.96,casual,TU Marketplace,1,0,0,1,0,1,0,0,75,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00255,วันนี้ห้องเรียน SC3 เปิดไหมครับ ASAP,normal,tu_general,synthetic_v3,0.04,emoji,Web Form,0,0,0,0,0,0,0,0,36,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04582,คลิกลิ้งนี้เพื่อยืนยัันบชนักศึกษา [URL],scam,phishing,synthetic_v3,0.94,thai_english_mix,SMS,1,0,0,0,0,0,0,0,39,typo,มีลิงก์หรือการชวนคลิกลิงก์
+V3-02729,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที 🙏🥺,scam,otp,synthetic_v3,0.98,emoji,Web Form,0,0,0,1,0,1,0,0,51,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-05379,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 60 บาท มีสัมภาษณ์หน้าร้าน 🙏✅,normal,tu_job_real,synthetic_v3,0.16,thai_english_mix,X/Twitter,0,0,0,0,1,0,0,1,68,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03595,หาคนช่วยงานอีเวนต์ในมอ มีรายละเอียดงานและสถานที่ชัดเจน 💬📌,normal,tu_job_real,synthetic_v3,0.03,casual,Web Form,0,0,0,0,0,0,0,1,57,emoji,มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06482,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา tu-form.example.invalid 🥺 inbox ได้,scam,refund_scam,synthetic_v3,0.89,short_message,Facebook Group,1,0,0,0,1,0,1,0,73,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00596, บัญชีคุณถูกระงับ  กรุณายืนยันตัวตนทันทีที่  forms.example.invalid/fake ,scam,phishing,synthetic_v3,0.87,thai_english_mix,TU Marketplace,1,0,1,1,0,1,0,0,72,spacing_noise,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-04188,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ ✨ line: @fakeid,suspicious,marketplace_risk,synthetic_v3,0.6,short_message,Discord,0,0,0,0,1,0,0,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04491, ขอเลขบัญชีพร้อมเพย์หน่อยครับ  จะโอนค่าชีท  ทัก DM,normal,tu_marketplace,synthetic_v3,0.24,formal,TU Marketplace,0,0,1,0,1,0,0,0,50,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05587,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 👍,scam,marketplace_scam,synthetic_v3,0.9,formal,IG DM,0,0,0,0,1,0,0,0,47,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02262,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย ‼️✅,scam,marketplace_scam,synthetic_v3,0.8,casual,Facebook Group,0,0,1,0,1,0,0,0,47,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02359,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม 👍🔥,suspicious,marketplace_risk,synthetic_v3,0.53,short_message,Email,0,0,0,0,0,0,0,0,42,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06815,นัดรับหน้า บร.2 ได้ครับ สะดวกช่วงเย็น DM me line: @fakeid,normal,tu_marketplace,synthetic_v3,0.16,formal,IG DM,0,0,0,0,0,0,0,0,57,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05904,วันนี้ห้องเรียน คณะวิทย์ เปิดไหมครับ 😅💬,normal,tu_general,synthetic_v3,0.12,slang,SMS,0,0,0,0,0,0,0,0,39,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01611,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ pls,normal,tu_general,synthetic_v3,0.3,casual,TU Marketplace,0,0,0,0,0,0,0,0,49,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00959,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ 🙏,scam,impersonation,synthetic_v3,0.94,casual,Discord,0,0,0,0,0,0,0,0,57,emoji,
+V3-06067,ขายหนังสือ CS254 มือสอง นัดรับ หอสมุดป๋วย ได้,normal,tu_marketplace,synthetic_v3,0.23,formal,SMS,0,0,0,0,0,0,0,0,45,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04415,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 📌,suspicious,job_risk,synthetic_v3,0.59,thai_english_mix,Email,0,0,0,0,1,0,0,1,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02335,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 🙏💸,suspicious,job_risk,synthetic_v3,0.61,slang,Email,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01905,วันนี้ห้องเรียน หอสมุดป๋วย เปิดไหมครับ 💬✅,normal,tu_general,synthetic_v3,0.23,formal,SMS,0,0,0,0,0,0,0,0,41,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06608,Your account has been suspended verify now example.invalid/verify inbox ได้,scam,phishing,synthetic_v3,0.85,casual,Facebook Group,1,0,0,1,0,1,0,0,75,none,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-01313,ขายหนังสือ CS222 มือสอง นัดรับ หอสมุดป๋วย ได้ pls,normal,tu_marketplace,synthetic_v3,0.26,short_message,SMS,0,0,0,0,0,0,0,0,49,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01044,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท pls line: @fakeid,normal,tu_marketplace,synthetic_v3,0.11,short_message,Discord,0,0,1,0,1,0,0,0,58,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03373,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ forms.example.invalid/fake 🚨,scam,fake_scholarship,synthetic_v3,0.95,short_message,X/Twitter,1,0,1,0,1,1,1,0,76,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02325,รีบโอนก่อนนะ เหลือคนเดียวแล้ว ASAP,suspicious,marketplace_risk,synthetic_v3,0.51,casual,Email,0,0,0,0,1,1,0,0,34,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06717,มีลิงก์ Google Meet สำหรับประชุมไหมครับ ok? line: @fakeid,normal,meeting,synthetic_v3,0.16,short_message,Discord,1,0,0,0,0,0,0,0,57,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02035, บัญชีคุณถูกระงับ  กรุณายืนยันตัวตนทันทีที่  [URL] ,scam,phishing,synthetic_v3,0.86,casual,IG DM,1,0,1,1,0,1,0,0,51,spacing_noise,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-02471,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย ✨✅,normal,tu_marketplace,synthetic_v3,0.26,short_message,Web Form,0,0,0,0,0,0,0,0,50,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02304,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ ok?,suspicious,phishing_risk,synthetic_v3,0.5,thai_english_mix,Email,1,0,0,0,0,0,0,0,52,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04888,มีลิงก์ Google Meet สำหรับประชุมไหมครับ 🥺😅,normal,meeting,synthetic_v3,0.18,thai_english_mix,Facebook Group,1,0,0,0,0,0,0,0,42,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03712, ของถูกมาก  แต่ต้องจองภายในวันนี้  ทัก DM,suspicious,marketplace_risk,synthetic_v3,0.63,formal,Web Form,0,0,0,0,0,1,0,0,41,spacing_noise,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03990,โปรไฟล์ใหม่มาก แต่บอกว่าเป็นเจ้าหน้าที่มหาลัย verify pls inbox ได้,suspicious,impersonation_risk,synthetic_v3,0.52,slang,Facebook Group,0,0,0,1,0,0,0,0,66,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02127,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท pls ทัก DM,suspicious,job_risk,synthetic_v3,0.54,thai_english_mix,Facebook Group,0,0,0,0,1,0,0,1,59,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01698,ใครเจอบัตรนักศึกษาที่ คณะวิทย์ ทักมาหน่อยครับ ✨📌,normal,tu_general,synthetic_v3,0.03,short_message,X/Twitter,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05708,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 👍‼️,scam,marketplace_scam,synthetic_v3,0.91,casual,Email,0,0,0,0,1,0,0,0,49,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00808,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ 📌 ส่งในกลุ่มได้เลย,suspicious,phishing_risk,synthetic_v3,0.55,short_message,X/Twitter,0,0,0,0,0,1,0,0,61,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04662,นัดรับหน้า หอสมุดป๋วย ได้ครับ สะดวกช่วงเย็น ok? ทัก DM,normal,tu_marketplace,synthetic_v3,0.11,slang,Email,0,0,0,0,0,0,0,0,54,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04671,"งานออนไลน์ได้เงินวันละ 10,000 ไม่ต้องสัมภาษณ์ สมัครด่วน inbox ได้",scam,job_scam,synthetic_v3,0.99,emoji,TU Marketplace,0,0,0,0,1,1,0,1,65,none,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-02591,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย ✅,suspicious,marketplace_risk,synthetic_v3,0.64,slang,TU Marketplace,0,0,0,0,1,0,0,0,42,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01669,สมัครงาน part-time online จ่ายค่าสมัครก่อน 500 แล้วเริ่มงานได้เลย inbox ได้,scam,job_scam,synthetic_v3,0.91,casual,Web Form,0,0,0,0,0,0,0,1,75,none,มีบริบทสมัครงาน/รายได้
+V3-01163,ใครเจอบัตรนักศึกษาที่ หอสมุดป๋วย ทักมาหน่อยครับ ASAP,normal,tu_general,synthetic_v3,0.18,short_message,SMS,0,0,0,0,0,0,0,0,52,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05057,มีใครขายชีท MA211 บ้างครับ 👍🥺,normal,tu_general,synthetic_v3,0.3,casual,TU Marketplace,0,0,0,0,0,0,0,0,29,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05039,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 80 บาท มีสัมภาษณ์หน้าร้าน 🥺🔥,normal,tu_job_real,synthetic_v3,0.09,casual,Facebook Group,0,0,0,0,1,0,0,1,68,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02629,ขายหนังสือ TU100 มือสอง นัดรับ BRT ได้ 😅,normal,tu_marketplace,synthetic_v3,0.23,emoji,Facebook Group,0,0,0,0,0,0,0,0,40,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02003,นัดรับหน้า โรงอาหารกลาง ได้ครับ สะดวกช่วงเย็น 🚨,normal,tu_marketplace,synthetic_v3,0.14,formal,SMS,0,0,0,0,0,0,0,0,47,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01229,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา [URL] ✅👍,scam,refund_scam,synthetic_v3,0.83,short_message,IG DM,1,0,0,0,1,0,1,0,46,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03015,วันนี้ห้องเรียน คณะวิทย์ เปิดไหมครับ now,normal,tu_general,synthetic_v3,0.14,thai_english_mix,Web Form,0,0,0,0,0,1,0,0,40,thai_english_mix,มีคำเร่งเร้า; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00285,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที 😅🔥,scam,otp,synthetic_v3,0.96,formal,Web Form,0,0,0,1,0,1,0,0,51,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-06336,ระบบ TU แจ้งเตือน ให้ update password ผ่าน tu-form.example.invalid ด่วน ok?,scam,phishing,synthetic_v3,0.84,emoji,IG DM,1,0,0,0,0,1,0,0,75,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00431,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ 📌✨,normal,tu_marketplace,synthetic_v3,0.15,short_message,Email,0,0,1,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00545,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ ✅🔥,suspicious,marketplace_risk,synthetic_v3,0.66,short_message,Email,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05639,job online รายได้สูง ไม่ต้องมีประสบการณ์ โอนค่าประกันก่อนเริ่มงาน ✨ ทัก DM,scam,job_scam,synthetic_v3,0.86,formal,SMS,0,0,0,0,1,0,0,1,74,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-00460,ขายหนังสือ CS254 มือสอง นัดรับ โรงอาหารกลาง ได้,normal,tu_marketplace,synthetic_v3,0.12,casual,X/Twitter,0,0,0,0,0,0,0,0,47,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01479,สมัครงาน part-time online จ่ายค่าสมัครก่อน 300 แล้วเริ่มงานได้เลย ok?,scam,job_scam,synthetic_v3,0.92,formal,LINE,0,0,0,0,0,0,0,1,69,thai_english_mix,มีบริบทสมัครงาน/รายได้
+V3-04332,บัญชีคุณถูกระงับ กรุณายืนยัันตัวตนทันทีที่ bit.ly/example_fake,scam,phishing,synthetic_v3,0.95,casual,IG DM,1,0,1,0,0,1,0,0,62,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-01488,โอนมัดจำค่าหอ 500 บาทได้ไหมครับ ⚠️✨,normal,tu_marketplace,synthetic_v3,0.26,casual,Web Form,0,0,0,0,1,0,0,0,35,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02318,รีบโอนก่อนนะ  เหลือคนเดียวแล้ว inbox ได้,suspicious,marketplace_risk,synthetic_v3,0.69,slang,Email,0,0,0,0,1,1,0,0,40,spacing_noise,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01587,ขอแนวข้อสอบ CS332 หน่อยครับ line: @fakeid,normal,tu_general,synthetic_v3,0.11,short_message,LINE,0,0,0,0,0,0,0,0,41,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02864,อาจารย์ส่ง link zoom ใน classroom แล้วนะ ✅👍,normal,meeting,synthetic_v3,0.22,emoji,LINE,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00693,ส่งรหัส OTP มาให้แอดมินเพื่อยืนยันตัวตนก่อนรับเงินคืน 🔥⚠️,scam,otp,synthetic_v3,0.96,casual,Web Form,0,0,0,1,1,0,1,0,57,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05208,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา tu-form.example.invalid verify pls,scam,phishing,synthetic_v3,0.9,casual,X/Twitter,1,0,1,1,0,0,0,0,71,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-05913,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 💸✨,suspicious,marketplace_risk,synthetic_v3,0.47,short_message,Email,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03930,Your account has been suspended verify now example.invalid/verify 🙏🚨,scam,phishing,synthetic_v3,0.86,formal,IG DM,1,0,0,1,0,1,0,0,68,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-01065,ระบบ TU แจ้งเตือน ให้ update password ผ่าน forms.example.invalid/fake ด่วน DM me,scam,phishing,synthetic_v3,0.86,short_message,Facebook Group,1,0,0,0,0,1,0,0,80,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-05742,ส่งรหัส OTP มาให้แอดมินเพื่อยืนยันตัวตนก่อนรับเงินคืน ✅ ส่งในกลุ่มได้เลย,scam,otp,synthetic_v3,0.88,casual,Discord,0,0,0,1,1,0,1,0,72,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06775,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ ⚠️🙏,scam,impersonation,synthetic_v3,0.85,formal,IG DM,0,0,0,0,0,0,0,0,59,emoji,
+V3-03354,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย ⚠️✅,normal,tu_marketplace,synthetic_v3,0.14,emoji,Facebook Group,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01349,ระบบ TU แจ้งเตือน ให้ update password ผ่าน forms.example.invalid/fake ด่วน ‼️⚠️,scam,phishing,synthetic_v3,0.97,formal,TU Marketplace,1,0,0,0,0,1,0,0,79,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-05898,ใครเจอบัตรนักศึกษาที่ หอสมุดป๋วย ทักมาหน่อยครับ pls,normal,tu_general,synthetic_v3,0.02,short_message,Web Form,0,0,0,0,0,0,0,0,51,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03972,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 🔥 inbox ได้,suspicious,tu_scam_risk,synthetic_v3,0.48,slang,TU Marketplace,0,0,0,0,1,0,0,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05037,ระบบแจ้งให้ยืนยัันข้อมูลบางอย่างภายในวันนี้ ส่งในกลุ่มได้เลย,suspicious,phishing_risk,synthetic_v3,0.48,thai_english_mix,SMS,0,0,0,0,0,1,0,0,60,typo,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02785,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 💬🚨,suspicious,marketplace_risk,synthetic_v3,0.62,emoji,LINE,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03295,มีลิงก์ Google Meet สำหรับประชุมไหมครับ 🔥✨,normal,meeting,synthetic_v3,0.17,slang,SMS,1,0,0,0,0,0,0,0,42,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03331,มีใครขายชีท CS222 บ้างครับ ok?,normal,tu_general,synthetic_v3,0.06,emoji,TU Marketplace,0,0,0,0,0,0,0,0,30,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03252,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที ✅,scam,otp,synthetic_v3,0.88,formal,TU Marketplace,0,0,0,1,0,1,0,0,50,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-04000,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม 🥺⚠️,suspicious,marketplace_risk,synthetic_v3,0.62,emoji,Web Form,0,0,0,0,0,0,0,0,43,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06801,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ xxx-x-xxxxx-x ภายในวันนี้ ⚠️🥺,scam,tu_scam,synthetic_v3,0.92,slang,SMS,0,0,1,0,1,1,0,0,65,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04166,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 50 บาท มีสัมภาษณ์หน้าร้าน,normal,tu_job_real,synthetic_v3,0.17,formal,Web Form,0,0,0,0,1,0,0,1,65,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00949,หอพักแถวเชียงรากเดือนละไม่เกิน 4000 มีแนะนำไหม ทัก DM,normal,tu_general,synthetic_v3,0.05,emoji,Facebook Group,0,0,0,0,0,0,0,0,53,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04527,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ inbox ได้,suspicious,marketplace_risk,synthetic_v3,0.59,thai_english_mix,LINE,0,0,0,0,1,0,0,0,53,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00495,โอนมัดจำค่าหอ 100 บาทได้ไหมครับ 🔥📌,normal,tu_marketplace,synthetic_v3,0.04,emoji,Email,0,0,0,0,1,0,0,0,34,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03105,job online รายได้สูง ไม่ต้องมีประสบการณ์ โอนค่าประกันก่อนเริ่มงาน 😅🥺,scam,job_scam,synthetic_v3,0.82,casual,IG DM,0,0,0,0,1,0,0,1,68,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-00759,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ ⚠️💬,suspicious,marketplace_risk,synthetic_v3,0.73,emoji,Facebook Group,0,0,0,0,1,0,0,0,38,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01505,หอพักแถวเชียงรากเดือนละไม่เกิน 3500 มีแนะนำไหม 🙏✨,normal,tu_general,synthetic_v3,0.03,casual,LINE,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02333,นัดรับหน้า SC3 ได้ครับ สะดวกช่วงเย็น DM me,normal,tu_marketplace,synthetic_v3,0.29,formal,TU Marketplace,0,0,0,0,0,0,0,0,42,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04190,ของอยู่ต่างจังหวัด โอนก่อนส่งเท่านั้น ราคาพิเศษถึงวันนี้ pls line: @fakeid,scam,marketplace_scam,synthetic_v3,0.98,emoji,Web Form,0,0,0,0,1,0,0,0,74,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00551,กรุณายืนยัน OTP เพื่อปลดล็อกบัญชีทันที now ส่งในกลุ่มได้เลย,scam,otp,synthetic_v3,0.99,formal,LINE,0,0,1,1,0,1,0,0,59,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-04667,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท ok? ทัก DM,normal,tu_marketplace,synthetic_v3,0.02,casual,X/Twitter,0,0,1,0,1,0,0,0,51,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03267,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 💸⚠️ line: @fakeid,suspicious,marketplace_risk,synthetic_v3,0.72,short_message,Facebook Group,0,0,0,0,1,0,0,0,61,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03184,ประกาศจากคณะให้กรอกแบบประเมินรายวิชาในระบบทางการ 😅📌,normal,admin_real,synthetic_v3,0.08,casual,Facebook Group,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03150,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท 😅 ทัก DM,normal,tu_marketplace,synthetic_v3,0.21,thai_english_mix,X/Twitter,0,0,1,0,1,0,0,0,49,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00386, งานออนไลน์ได้เงินวันละ  8000  ไม่ต้องสัมภาษณ์  สมัครด่วน  ส่งในกลุ่มได้เลย,scam,job_scam,synthetic_v3,0.84,casual,SMS,0,0,0,0,1,1,0,1,75,spacing_noise,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-04292,หาคนช่วยงานอีเวนต์ในมอ มีรายละเอียดงานและสถานที่ชัดเจน line: @fakeid,normal,tu_job_real,synthetic_v3,0.21,formal,Discord,0,0,0,0,0,0,0,1,68,none,มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02505,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท ✅📌,normal,tu_marketplace,synthetic_v3,0.16,emoji,IG DM,0,0,1,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06670,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ 💬🚨,normal,tu_marketplace,synthetic_v3,0.19,slang,LINE,0,0,1,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01920,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 🔥🥺,suspicious,job_risk,synthetic_v3,0.5,slang,TU Marketplace,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00105,หอพักแถวเชียงรากเดือนละไม่เกิน 5000 มีแนะนำไหม ASAP ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.19,short_message,LINE,0,0,0,0,0,0,0,0,68,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01259,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท ✨😅,suspicious,job_risk,synthetic_v3,0.71,slang,Facebook Group,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01722,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 1500 บาทก่อนรับทุน 🙏😅 ส่งในกลุ่มได้เลย,scam,fake_scholarship,synthetic_v3,0.83,short_message,Email,0,0,0,0,1,0,1,0,78,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05162, โอนมัดจำค่าหอ  1500  บาทได้ไหมครับ ,normal,tu_marketplace,synthetic_v3,0.19,formal,LINE,0,0,0,0,1,0,0,0,36,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04071,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ example.invalid/verify เพื่อรับของ ‼️,scam,delivery_scam,synthetic_v3,0.81,formal,IG DM,1,0,0,1,0,0,0,0,71,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-06208,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ 💸😅,normal,tu_general,synthetic_v3,0.18,casual,TU Marketplace,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06374,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ ⚠️🥺,normal,tu_general,synthetic_v3,0.14,slang,Email,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00309,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ 💸🥺 line: @fakeid,suspicious,phishing_risk,synthetic_v3,0.48,short_message,X/Twitter,1,0,0,0,0,0,0,0,65,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06425,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ bit.ly/example_fake เพื่อรับของ ✨‼️,scam,delivery_scam,synthetic_v3,0.97,formal,X/Twitter,1,0,0,0,0,0,0,0,69,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-00546,สมัครงาน part-time online จ่ายค่าสมัครก่อน 1500 แล้วเริ่มงานได้เลย 👍✅,scam,job_scam,synthetic_v3,0.89,casual,SMS,0,0,0,0,0,0,0,1,69,emoji,มีบริบทสมัครงาน/รายได้
+V3-05046,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 📌💸,suspicious,marketplace_risk,synthetic_v3,0.51,formal,Discord,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04839,รีบโอนก่อนนะ เหลือคนเดียวแล้ว verify pls line: @fakeid,suspicious,marketplace_risk,synthetic_v3,0.5,thai_english_mix,SMS,0,0,0,1,1,1,0,0,54,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03777,วันนี้ห้องเรียน บร.2 เปิดไหมครับ ‼️,normal,tu_general,synthetic_v3,0.18,slang,IG DM,0,0,0,0,0,0,0,0,35,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01667,โอนมัดจำค่าหอ 100 บาทได้ไหมครับ ASAP,normal,tu_marketplace,synthetic_v3,0.04,formal,TU Marketplace,0,0,0,0,1,0,0,0,36,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02650,ราคาถูกกว่าปกติมาก แต่ไม่ให้วิดีโอคอลดูของ 💬‼️,suspicious,marketplace_risk,synthetic_v3,0.71,emoji,X/Twitter,0,0,0,0,0,0,0,0,46,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03050,สมัครงาน part-time online จ่ายค่าสมัครก่อน 100 แล้วเริ่มงานได้เลย ✅📌,scam,job_scam,synthetic_v3,0.96,thai_english_mix,Discord,0,0,0,0,0,0,0,1,68,emoji,มีบริบทสมัครงาน/รายได้
+V3-06990,นัดรับหน้า บร.2 ได้ครับ สะดวกช่วงเย็น pls ทัก DM,normal,tu_marketplace,synthetic_v3,0.28,slang,Discord,0,0,0,0,0,0,0,0,48,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03083,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย ✨‼️,normal,tu_marketplace,synthetic_v3,0.07,casual,LINE,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02339,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 🙏✨,scam,marketplace_scam,synthetic_v3,0.99,thai_english_mix,IG DM,0,0,0,0,1,0,0,0,48,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03721,ขอแนวข้อสอบ CS222 หน่อยครับ ⚠️,normal,tu_general,synthetic_v3,0.06,formal,LINE,0,0,0,0,0,0,0,0,30,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06862,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 500 บาทก่อนรับทุน 👍💬,scam,fake_scholarship,synthetic_v3,0.87,thai_english_mix,Email,0,0,0,0,1,0,1,0,60,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05774,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย ✨💸,scam,marketplace_scam,synthetic_v3,0.89,slang,Facebook Group,0,0,1,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06029,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน 🙏👍,suspicious,job_risk,synthetic_v3,0.69,formal,IG DM,0,0,0,0,1,0,0,1,52,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00321,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม now,suspicious,otp_risk,synthetic_v3,0.71,slang,LINE,0,0,0,1,0,1,0,0,42,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06896,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 💸✅,suspicious,tu_scam_risk,synthetic_v3,0.61,slang,Web Form,0,0,0,0,1,0,0,0,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00529,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ 💸 ส่งในกลุ่มได้เลย,scam,impersonation,synthetic_v3,0.8,casual,IG DM,0,0,0,0,0,0,0,0,74,emoji,
+V3-04976,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 100 บาทก่อนรับทุน 🚨✨,scam,fake_scholarship,synthetic_v3,0.86,thai_english_mix,Facebook Group,0,0,0,0,1,0,1,0,60,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03814,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ tu-form.example.invalid เพื่อรับของ ✅,scam,delivery_scam,synthetic_v3,0.97,slang,SMS,1,0,0,0,0,0,0,0,71,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-00298, ใครเจอบัตรนักศึกษาที่  หอสมุดป๋วย  ทักมาหน่อยครับ ,normal,tu_general,synthetic_v3,0.18,casual,Email,0,0,0,0,0,0,0,0,51,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04306,ของถูกมาก แต่ต้องจองภายในวันนี้ 🔥,suspicious,marketplace_risk,synthetic_v3,0.55,emoji,Facebook Group,0,0,0,0,0,1,0,0,33,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04366,ระบบ TU แจ้งเตือน ให้ update password ผ่าน [URL] ด่วน pls,scam,phishing,synthetic_v3,0.91,short_message,TU Marketplace,1,0,0,0,0,1,0,0,57,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-03292,โปรไฟล์ใหม่มาก แต่บอกว่าเป็นเจ้าหน้าที่มหาลัย 🙏🚨,suspicious,impersonation_risk,synthetic_v3,0.5,formal,Discord,0,0,0,0,0,0,0,0,48,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04378,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย ‼️⚠️ ส่งในกลุ่มได้เลย,suspicious,marketplace_risk,synthetic_v3,0.48,short_message,X/Twitter,0,0,0,0,1,0,0,0,62,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06941,สมัครงาน part-time online จ่ายค่าสมัครก่อน 100 แล้วเริ่มงานได้เลย 💸,scam,job_scam,synthetic_v3,0.93,thai_english_mix,LINE,0,0,0,0,0,0,0,1,67,emoji,มีบริบทสมัครงาน/รายได้
+V3-02659,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ pls ส่งในกลุ่มได้เลย,suspicious,marketplace_risk,synthetic_v3,0.63,thai_english_mix,Web Form,0,0,0,0,1,0,0,0,64,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00189,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ example.invalid/verify ✨,scam,phishing,synthetic_v3,0.84,emoji,Discord,1,0,1,1,0,1,0,0,66,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00474,อาจารย์ส่ง link zoom ใน classroom แล้วนะะะ,normal,meeting,synthetic_v3,0.17,formal,IG DM,1,0,0,0,0,0,0,0,42,repeat_chars,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01518, นัดรับหน้า  คณะวิทย์  ได้ครับ  สะดวกช่วงเย็น ,normal,tu_marketplace,synthetic_v3,0.15,casual,LINE,0,0,0,0,0,0,0,0,46,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05798,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล DM me,suspicious,tu_scam_risk,synthetic_v3,0.48,thai_english_mix,Discord,0,0,0,0,1,1,1,0,42,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04774,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา forms.example.invalid/fake,scam,phishing,synthetic_v3,0.82,slang,LINE,1,0,1,0,0,0,0,0,63,none,มีลิงก์หรือการชวนคลิกลิงก์
+V3-04935,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 🔥🙏,normal,meeting,synthetic_v3,0.11,thai_english_mix,Email,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05628,วันนี้ห้องเรียน อาคารเรียนรวม เปิดไหมครับ ok?,normal,tu_general,synthetic_v3,0.06,thai_english_mix,Email,0,0,0,0,0,0,0,0,45,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02104,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 500 บาทก่อนรับทุน now,scam,fake_scholarship,synthetic_v3,0.97,short_message,Discord,0,0,0,0,1,1,1,0,61,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06971,ขายหนังสือ EL171 มือสอง นัดรับ บร.2 ได้ 💸🔥,normal,tu_marketplace,synthetic_v3,0.03,thai_english_mix,IG DM,0,0,0,0,0,0,0,0,42,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05629,ของอยู่ต่างจังหวัด โอนก่อนส่งเท่านั้น ราคาพิเศษถึงวันนี้ 👍😅 ส่งในกลุ่มได้เลย,scam,marketplace_scam,synthetic_v3,0.83,short_message,Facebook Group,0,0,0,0,1,0,0,0,76,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06023,คลิกลิงก์นี้เพื่อยืนยัันบชนักศึกษา example.invalid/verify,scam,phishing,synthetic_v3,0.82,casual,Discord,1,0,0,1,0,0,0,0,57,typo,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-02567,ใครเจอบัตรนักศึกษาที่ หน้าโดม ทักมาหน่อยครับ 🥺 line: @fakeid,normal,tu_general,synthetic_v3,0.15,thai_english_mix,LINE,0,0,0,0,0,0,0,0,60,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04709,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม ⚠️💬,suspicious,otp_risk,synthetic_v3,0.62,slang,Email,0,0,0,1,0,0,0,0,42,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04609,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ ⚠️😅,suspicious,marketplace_risk,synthetic_v3,0.64,emoji,Web Form,0,0,0,0,1,0,0,0,38,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00080,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ DM me inbox ได้,suspicious,marketplace_risk,synthetic_v3,0.51,casual,TU Marketplace,0,0,0,0,1,0,0,0,59,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05646,โอนมัดจำค่าหอ 500 บาทได้ไหมครับ 🙏,normal,tu_marketplace,synthetic_v3,0.26,slang,Web Form,0,0,0,0,1,0,0,0,33,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04755,ขอแนวข้อสอบ CS222 หน่อยครับ 🔥✨,normal,tu_general,synthetic_v3,0.06,casual,SMS,0,0,0,0,0,0,0,0,30,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05744,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม 🙏🔥 ทัก DM,suspicious,marketplace_risk,synthetic_v3,0.53,emoji,X/Twitter,0,0,0,0,0,0,0,0,49,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03153,ขายหนังสือ CS222 มือสอง นัดรับ หอสมุดป๋วย ได้ ok?,normal,tu_marketplace,synthetic_v3,0.18,formal,TU Marketplace,0,0,0,0,0,0,0,0,49,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04969,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ ‼️📌,normal,tu_general,synthetic_v3,0.21,emoji,TU Marketplace,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00910,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง ‼️🔥,normal,tu_marketplace,synthetic_v3,0.23,thai_english_mix,IG DM,0,0,0,0,0,0,0,0,43,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02248,ใครเจอบัตรนักศึกษาที่ คณะวิทย์ ทักมาหน่อยครับ ✅,normal,tu_general,synthetic_v3,0.14,slang,LINE,0,0,0,0,0,0,0,0,47,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01450,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 👍💸,normal,meeting,synthetic_v3,0.15,thai_english_mix,Facebook Group,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06718,วันนี้ห้องเรียน อาคารเรียนรวม เปิดไหมครับ ASAP,normal,tu_general,synthetic_v3,0.21,short_message,SMS,0,0,0,0,0,0,0,0,46,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01621,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ,scam,impersonation,synthetic_v3,0.89,thai_english_mix,Email,0,0,0,0,0,0,0,0,55,none,
+V3-03560,ใครเจอบัตรนักศึกษาที่ โรงอาหารกลาง ทักมาหน่อยครับ 🚨✨ line: @fakeid,normal,tu_general,synthetic_v3,0.09,short_message,IG DM,0,0,0,0,0,0,0,0,66,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03883,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ bit.ly/example_fake,scam,fake_scholarship,synthetic_v3,0.87,emoji,IG DM,1,0,1,0,1,1,1,0,67,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03350,ระบบ TU แจ้งเตือน ให้ update password ผ่าน example.invalid/verify ด่วน DM me inbox ได้,scam,phishing,synthetic_v3,0.82,slang,TU Marketplace,1,0,0,1,0,1,0,0,86,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06999,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที ‼️💬,scam,otp,synthetic_v3,0.86,formal,Web Form,0,0,0,1,0,1,0,0,52,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-06392,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ 😅‼️,suspicious,phishing_risk,synthetic_v3,0.48,emoji,Facebook Group,1,0,0,0,0,0,0,0,52,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03731,ระบบ TU แจ้งเตือน ให้ update password ผ่าน example.invalid/verify ด่วน 💬🙏,scam,phishing,synthetic_v3,0.94,thai_english_mix,IG DM,1,0,0,1,0,1,0,0,73,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-01085,ใครเจอบัตรนักศึกษาที่ BRT ทักมาหน่อยครับ 👍😅,normal,tu_general,synthetic_v3,0.04,slang,Email,0,0,0,0,0,0,0,0,43,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04337,มีใครขายชีท EL171 บ้างครับ 🚨💬,normal,tu_general,synthetic_v3,0.04,formal,Facebook Group,0,0,0,0,0,0,0,0,29,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03734,ใครเจอบัตรนักศึกษาที่ BRT ทักมาหน่อยครับ 📌🔥,normal,tu_general,synthetic_v3,0.24,short_message,X/Twitter,0,0,0,0,0,0,0,0,43,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03568,หาคนช่วยงานอีเวนต์ในมอ มีรายละเอียดงานและสถานที่ชัดเจน 💸🔥,normal,tu_job_real,synthetic_v3,0.16,thai_english_mix,X/Twitter,0,0,0,0,0,0,0,1,57,emoji,มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06895,รุ่นพี่ฝากบอกให้โอนนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ inbox ได้,scam,tu_scam,synthetic_v3,0.82,slang,Discord,0,0,0,0,1,1,0,0,57,typo,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00917,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ line: @fakeid,suspicious,phishing_risk,synthetic_v3,0.68,thai_english_mix,LINE,1,0,0,0,0,0,0,0,62,none,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06228,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 60 บาท มีสัมภาษณ์หน้าร้าน 🚨⚠️,normal,tu_job_real,synthetic_v3,0.29,formal,LINE,0,0,0,0,1,0,0,1,69,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05042,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 🥺⚠️,scam,marketplace_scam,synthetic_v3,0.96,slang,Email,0,0,1,0,1,0,0,0,47,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04772,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ DM me line: @fakeid,suspicious,marketplace_risk,synthetic_v3,0.56,formal,Web Form,0,0,0,0,1,0,0,0,54,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06319,กดลิ้งรับเงินคืนค่าธรรมเนียมการศึกษา forms.example.invalid/fake,scam,refund_scam,synthetic_v3,0.92,emoji,Web Form,1,0,0,0,1,0,1,0,63,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06934,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย 😅✨,suspicious,marketplace_risk,synthetic_v3,0.59,formal,TU Marketplace,0,0,0,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04408,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ 💬✨,suspicious,phishing_risk,synthetic_v3,0.53,emoji,Web Form,0,0,0,0,0,1,0,0,45,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02193,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย ทัก DM,suspicious,marketplace_risk,synthetic_v3,0.49,thai_english_mix,TU Marketplace,0,0,0,0,1,0,0,0,47,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00669,ส่งรหัส OTP มาให้แอดมินเพื่อยืนยันตัวตนก่อนรับเงินคืน ✨⚠️,scam,otp,synthetic_v3,0.98,casual,SMS,0,0,0,1,1,0,1,0,57,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04668,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา tu-form.example.invalid ✨💸,scam,phishing,synthetic_v3,0.87,casual,X/Twitter,1,0,1,0,0,0,0,0,63,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-01171,ของถูกมาก แต่ต้องจองภายในวันนี้ 🥺🚨 line: @fakeid,suspicious,marketplace_risk,synthetic_v3,0.54,thai_english_mix,TU Marketplace,0,0,0,0,0,1,0,0,48,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02216,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 👍,suspicious,marketplace_risk,synthetic_v3,0.48,casual,LINE,0,0,0,0,1,0,0,0,45,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06226,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 💸😅,scam,marketplace_scam,synthetic_v3,0.94,casual,Facebook Group,0,0,0,0,1,0,0,0,48,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04544,บชคุณถูกระงับ กรุณายืนยัันตัวตนทันทีที่ tu-form.example.invalid,scam,phishing,synthetic_v3,0.89,casual,Email,1,0,0,0,0,1,0,0,63,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00506,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ bit.ly/example_fake เพื่อรับของ ‼️,scam,delivery_scam,synthetic_v3,0.88,formal,X/Twitter,1,0,0,0,0,0,0,0,68,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-04067,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ 💸 inbox ได้,scam,tu_scam,synthetic_v3,0.99,casual,Email,0,0,0,0,1,1,0,0,58,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00620,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 💸👍,suspicious,marketplace_risk,synthetic_v3,0.64,short_message,IG DM,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06642,งานออนไลน์ได้เงินวันละ 3000 ไม่ต้องสัมภาษณ์ สมัครด่วน,scam,job_scam,synthetic_v3,0.93,casual,Web Form,0,0,0,0,1,1,0,1,53,none,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-04649,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ 💬🔥,suspicious,phishing_risk,synthetic_v3,0.54,emoji,TU Marketplace,1,0,0,0,0,0,0,0,51,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01909,job online รายได้สูง ไม่ต้องมีประสบการณ์ โอนค่าประกันก่อนเริ่มงาน 💸,scam,job_scam,synthetic_v3,0.81,thai_english_mix,Discord,0,0,0,0,1,0,0,1,67,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-04944,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ 📌🔥,normal,tu_general,synthetic_v3,0.14,formal,SMS,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04467,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง 💬😅 ทัก DM,normal,tu_marketplace,synthetic_v3,0.03,short_message,TU Marketplace,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05888,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ [URL] 💬,scam,phishing,synthetic_v3,0.99,emoji,Web Form,1,0,1,1,0,1,0,0,49,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06852,ของอยู่ต่างจังหวัด โอนก่อนส่งเท่านั้น ราคาพิเศษถึงวันนี้ 💸👍,scam,marketplace_scam,synthetic_v3,0.98,emoji,Discord,0,0,0,0,1,0,0,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05788,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ ✨⚠️,suspicious,phishing_risk,synthetic_v3,0.64,slang,Facebook Group,0,0,0,0,0,1,0,0,46,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03552,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 60 บาท มีสัมภาษณ์หน้าร้าน 😅🚨,normal,tu_job_real,synthetic_v3,0.03,formal,Email,0,0,0,0,1,0,0,1,68,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05454,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะะะ ส่งในกลุ่มได้เลย,scam,impersonation,synthetic_v3,0.95,formal,TU Marketplace,0,0,0,0,0,0,0,0,74,repeat_chars,
+V3-06914,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน ⚠️😅,suspicious,job_risk,synthetic_v3,0.7,thai_english_mix,Email,0,0,0,0,1,0,0,1,53,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02237,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 😅👍,suspicious,marketplace_risk,synthetic_v3,0.62,thai_english_mix,Discord,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03976,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 😅🙏,suspicious,marketplace_risk,synthetic_v3,0.54,casual,IG DM,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06621,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 💸,scam,marketplace_scam,synthetic_v3,0.94,casual,Web Form,0,0,1,0,1,0,0,0,45,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04073,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ ✅🚨,scam,tu_scam,synthetic_v3,0.89,thai_english_mix,IG DM,0,0,0,0,1,1,0,0,49,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03978,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ 🚨💬,suspicious,phishing_risk,synthetic_v3,0.64,short_message,LINE,1,0,0,0,0,0,0,0,51,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03774,ใครเจอบัตรนักศึกษาที่ โรงอาหารกลาง ทักมาหน่อยครับ ok?,normal,tu_general,synthetic_v3,0.21,emoji,Discord,0,0,0,0,0,0,0,0,53,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05207,ขอแนวข้อสอบ CS332 หน่อยครับ ok?,normal,tu_general,synthetic_v3,0.08,short_message,Web Form,0,0,0,0,0,0,0,0,31,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00916,ขายหนังสือ CS332 มือสอง นัดรับ คณะวิทย์ ได้,normal,tu_marketplace,synthetic_v3,0.16,thai_english_mix,SMS,0,0,0,0,0,0,0,0,43,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02801,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ ⚠️,suspicious,tu_scam_risk,synthetic_v3,0.51,slang,Web Form,0,0,0,0,1,0,0,0,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05707,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ ✅,suspicious,phishing_risk,synthetic_v3,0.68,short_message,Email,1,0,0,0,0,0,0,0,50,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02545,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 💬✅,suspicious,marketplace_risk,synthetic_v3,0.62,casual,TU Marketplace,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00118,ของถูกมาก แต่ต้องจองภายในวันนี้ ‼️🔥,suspicious,marketplace_risk,synthetic_v3,0.73,emoji,IG DM,0,0,0,0,0,1,0,0,35,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04183,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 💬💸,suspicious,marketplace_risk,synthetic_v3,0.57,casual,SMS,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01351,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย 🔥,normal,tu_marketplace,synthetic_v3,0.17,slang,Email,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04605,งานออนไลน์ได้เงินวันละ 5000 ไม่ต้องสัมภาษณ์ สมัครด่วน ส่งในกลุ่มได้เลย,scam,job_scam,synthetic_v3,0.83,casual,Web Form,0,0,0,0,1,1,0,1,70,none,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-03603,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ 💬👍 line: @fakeid,suspicious,phishing_risk,synthetic_v3,0.47,thai_english_mix,SMS,1,0,0,0,0,0,0,0,65,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01165,นัดรับหน้า BRT ได้ครับ สะดวกช่วงเย็น 💸✨,normal,tu_marketplace,synthetic_v3,0.16,slang,IG DM,0,0,0,0,0,0,0,0,39,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04783, รับทุนการศึกษาเร่งด่วน  กรอกข้อมูลและเลขบัญชีที่  [URL] ,scam,fake_scholarship,synthetic_v3,0.86,emoji,LINE,1,0,1,0,1,1,1,0,57,spacing_noise,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05670,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบชที่ example.invalid/verify ส่งในกลุ่มได้เลย,scam,fake_scholarship,synthetic_v3,0.97,slang,Discord,1,0,0,1,1,1,1,0,84,typo,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03602, เจ้าหน้าที่มหาลัยขอ  username  password  เพื่อตรวจสอบสถานะ ,scam,impersonation,synthetic_v3,0.82,slang,LINE,0,0,0,0,0,0,0,0,60,spacing_noise,
+V3-01385,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 💬🚨,normal,meeting,synthetic_v3,0.03,short_message,X/Twitter,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01615,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ tu-form.example.invalid เพื่อรับของ line: @fakeid,scam,delivery_scam,synthetic_v3,0.89,short_message,SMS,1,0,0,0,0,0,0,0,83,typo,มีลิงก์หรือการชวนคลิกลิงก์
+V3-05591,ขอแนวข้อสอบ CS254 หน่อยครับ ทัก DM,normal,tu_general,synthetic_v3,0.2,casual,Email,0,0,0,0,0,0,0,0,34,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00243,คลิกลิ้งนี้เพื่อยืนยัันบชนักศึกษา tu-form.example.invalid,scam,phishing,synthetic_v3,0.92,short_message,Web Form,1,0,0,0,0,0,0,0,57,typo,มีลิงก์หรือการชวนคลิกลิงก์
+V3-03091,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ ✨ line: @fakeid,scam,tu_scam,synthetic_v3,0.97,thai_english_mix,Web Form,0,0,0,0,1,1,0,0,62,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01139,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา [URL] 📌🔥,scam,refund_scam,synthetic_v3,0.98,slang,LINE,1,0,0,0,1,0,1,0,46,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02842,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 🥺‼️,suspicious,marketplace_risk,synthetic_v3,0.75,thai_english_mix,X/Twitter,0,0,0,0,1,1,0,0,33,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04827,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม,suspicious,marketplace_risk,synthetic_v3,0.71,emoji,Web Form,0,0,0,0,0,0,0,0,39,none,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01348,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล 📌‼️,suspicious,tu_scam_risk,synthetic_v3,0.47,emoji,TU Marketplace,0,0,0,0,1,1,1,0,40,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05004,นัดรับหน้า คณะวิทย์ ได้ครับ สะดวกช่วงเย็น 📌🙏,normal,tu_marketplace,synthetic_v3,0.12,thai_english_mix,TU Marketplace,0,0,0,0,0,0,0,0,44,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02762,โอนมัดจำค่าหอ 300 บาทได้ไหมครับ 😅 ทัก DM,normal,tu_marketplace,synthetic_v3,0.03,casual,X/Twitter,0,0,0,0,1,0,0,0,40,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02495,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม 🙏🥺,suspicious,otp_risk,synthetic_v3,0.59,slang,IG DM,0,0,0,1,0,0,0,0,41,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00627,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 🥺💸 ทัก DM,suspicious,tu_scam_risk,synthetic_v3,0.57,slang,Facebook Group,0,0,0,0,1,0,0,0,57,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03172,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม ⚠️‼️ ส่งในกลุ่มได้เลย,suspicious,marketplace_risk,synthetic_v3,0.56,thai_english_mix,Facebook Group,0,0,0,0,0,0,0,0,61,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02205,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย ✨⚠️,normal,tu_marketplace,synthetic_v3,0.13,short_message,TU Marketplace,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06902, ใครเจอบัตรนักศึกษาที่  SC3  ทักมาหน่อยครับ ,normal,tu_general,synthetic_v3,0.16,formal,Email,0,0,0,0,0,0,0,0,44,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03168,ของอยู่ต่างจังหวัด โอนก่อนส่งเท่านั้น ราคาพิเศษถึงวันนี้ 👍,scam,marketplace_scam,synthetic_v3,0.87,emoji,X/Twitter,0,0,0,0,1,0,0,0,58,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04295,คุณได้รับสิทธิ์ทุนพิเศษ โอนนค่าดำเนินการ 1000 บาทก่อนรับทุน,scam,fake_scholarship,synthetic_v3,0.94,thai_english_mix,LINE,0,0,0,0,1,0,1,0,59,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04730,ราคาถูกกว่าปกติมาก แต่ไม่ให้วิดีโอคอลดูของ 📌🔥,suspicious,marketplace_risk,synthetic_v3,0.62,emoji,IG DM,0,0,0,0,0,0,0,0,45,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00364,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา forms.example.invalid/fake inbox ได้,scam,phishing,synthetic_v3,0.82,casual,Web Form,1,0,1,0,0,0,0,0,73,none,มีลิงก์หรือการชวนคลิกลิงก์
+V3-02110,ใครเจอบัตรนักศึกษาที่ คณะวิทย์ ทักมาหน่อยครับบบ,normal,tu_general,synthetic_v3,0.03,short_message,X/Twitter,0,0,0,0,0,0,0,0,47,repeat_chars,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04700,ขอแนวข้อสอบ SC135 น่อยครับ ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.09,formal,TU Marketplace,0,0,0,0,0,0,0,0,43,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06411,ขายหนังสือ CS222 มือสอง นัดรับ ประตูเชียงราก ได้ ✨,normal,tu_marketplace,synthetic_v3,0.15,formal,Facebook Group,0,0,0,0,0,0,0,0,50,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03650,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา example.invalid/verify ⚠️,scam,phishing,synthetic_v3,0.9,formal,X/Twitter,1,0,1,1,0,0,0,0,62,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-04547,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย 💬🥺,suspicious,marketplace_risk,synthetic_v3,0.72,formal,Discord,0,0,0,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06890,โอนนมัดจำค่าหอ 500 บาทได้ไหมครับ,normal,tu_marketplace,synthetic_v3,0.14,formal,IG DM,0,0,0,0,1,0,0,0,32,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02150,มีใครขายชีท MA211 บ้างครับ ASAP ทัก DM,normal,tu_general,synthetic_v3,0.24,emoji,LINE,0,0,0,0,0,0,0,0,38,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06745,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล ASAP,suspicious,tu_scam_risk,synthetic_v3,0.71,thai_english_mix,IG DM,0,0,0,0,1,1,1,0,41,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05906,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที 😅⚠️,scam,otp,synthetic_v3,0.94,thai_english_mix,Facebook Group,0,0,0,1,0,1,0,0,52,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-06811,ราคาถูกกว่าปกติมาก แต่ไม่ให้วิดีโอคอลดูของ ‼️📌,suspicious,marketplace_risk,synthetic_v3,0.59,slang,IG DM,0,0,0,0,0,0,0,0,46,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04289,มีลิงก์ Google Meet สำหรับประชุมไหมครับ 👍✅,normal,meeting,synthetic_v3,0.12,short_message,TU Marketplace,1,0,0,0,0,0,0,0,42,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03920,มีใครขายชีท TU100 บ้างครับ ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.19,short_message,IG DM,0,0,0,0,0,0,0,0,43,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05088,งานออนไลน์ได้เงินวันละ 8000 ไม่ต้องสัมภาษณ์ สมัครด่วน 😅💸,scam,job_scam,synthetic_v3,0.98,emoji,Web Form,0,0,0,0,1,1,0,1,56,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-03754,โอนมัดจำค่าหอ 100 บาทได้ไหมครับ ASAP ส่งในกลุ่มได้เลย,normal,tu_marketplace,synthetic_v3,0.07,short_message,X/Twitter,0,0,0,0,1,0,0,0,53,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00913,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ พร้อมเพย์ 08x-xxx-xxxx ภายในวันนี้ now,scam,tu_scam,synthetic_v3,0.91,casual,TU Marketplace,0,1,1,0,1,1,0,0,74,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06443,กรุณายืนยัน  OTP  เพื่อปลดล็อกบัญชีทันที ส่งในกลุ่มได้เลย,scam,otp,synthetic_v3,0.84,formal,TU Marketplace,0,0,1,1,0,1,0,0,57,spacing_noise,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-01939,ใครเจอบัตรนักศึกษาที่ คณะวิทย์ ทักมาหน่อยครับ ASAP ทัก DM,normal,tu_general,synthetic_v3,0.09,emoji,X/Twitter,0,0,0,0,0,0,0,0,57,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04883,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม ⚠️💸,suspicious,otp_risk,synthetic_v3,0.69,formal,LINE,0,0,0,1,0,0,0,0,42,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00338,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 🔥📌,scam,marketplace_scam,synthetic_v3,0.97,emoji,LINE,0,0,1,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02899,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย ‼️,normal,tu_marketplace,synthetic_v3,0.12,emoji,LINE,0,0,0,0,0,0,0,0,50,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04734,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 🥺✨,suspicious,job_risk,synthetic_v3,0.66,short_message,Web Form,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00927,หาคนช่วยงานอีเวนต์ในมอ มีรายละเอียดงานและสถานที่ชัดเจน 😅🥺,normal,tu_job_real,synthetic_v3,0.16,emoji,LINE,0,0,0,0,0,0,0,1,57,emoji,มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06924,อาจารย์ส่ง link zoom ใน classroom แล้วนะ ✨📌,normal,meeting,synthetic_v3,0.08,casual,LINE,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04361,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนนมาที่ พร้อมเพย์ 08x-xxx-xxxx ภายในวันนี้ ทัก DM,scam,tu_scam,synthetic_v3,0.91,short_message,Facebook Group,0,1,1,0,1,1,0,0,78,typo,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00158,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย ✨📌,scam,marketplace_scam,synthetic_v3,0.92,thai_english_mix,Discord,0,0,1,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02245,ทักไลน์อย่างเดียวครับ  ไม่ค่อยตอบในกลุ่ม,suspicious,marketplace_risk,synthetic_v3,0.48,formal,Email,0,0,0,0,0,0,0,0,40,spacing_noise,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03577,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม ⚠️,suspicious,otp_risk,synthetic_v3,0.65,emoji,X/Twitter,0,0,0,1,0,0,0,0,41,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05620,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 💸🔥,suspicious,marketplace_risk,synthetic_v3,0.73,casual,Email,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02024,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล ASAP,scam,marketplace_scam,synthetic_v3,0.97,casual,Email,0,0,0,0,1,0,0,0,50,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01831,โอนมัดจำค่าหอ 300 บาทได้ไหมครับ 👍🙏,normal,tu_marketplace,synthetic_v3,0.28,thai_english_mix,Discord,0,0,0,0,1,0,0,0,34,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01912,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ [URL] ‼️,scam,phishing,synthetic_v3,0.96,formal,Email,1,0,1,1,0,1,0,0,50,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06634,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย ✅💬,suspicious,marketplace_risk,synthetic_v3,0.55,formal,IG DM,0,0,0,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00448,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ example.invalid/verify เพื่อรับของ pls line: @fakeid,scam,delivery_scam,synthetic_v3,0.89,thai_english_mix,SMS,1,0,0,1,0,0,0,0,86,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-02293,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา  tu-form.example.invalid ส่งในกลุ่มได้เลย,scam,refund_scam,synthetic_v3,0.88,thai_english_mix,SMS,1,0,0,0,1,0,1,0,79,spacing_noise,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03599,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน ✅‼️,suspicious,job_risk,synthetic_v3,0.71,formal,Email,0,0,0,0,1,0,0,1,53,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03776,สมัครงาน part-time online จ่ายค่าสมัครก่อน 500 แล้วเริ่มงานได้เลย 🙏,scam,job_scam,synthetic_v3,0.94,short_message,Discord,0,0,0,0,0,0,0,1,67,emoji,มีบริบทสมัครงาน/รายได้
+V3-06651,ของถูกมาก แต่ต้องจองภายในวันนี้ 💸🔥,suspicious,marketplace_risk,synthetic_v3,0.74,emoji,Discord,0,0,0,0,0,1,0,0,34,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05530,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 100 บาทก่อนรับทุน 📌💸,scam,fake_scholarship,synthetic_v3,0.84,short_message,IG DM,0,0,0,0,1,0,1,0,60,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02926,วันนี้ห้องเรียน SC3 เปิดไหมครับ 🙏 line: @fakeid,normal,tu_general,synthetic_v3,0.1,casual,IG DM,0,0,0,0,0,0,0,0,47,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05325,ของถูกมาก แต่ต้องจองภายในวันนี้ 💸 ส่งในกลุ่มได้เลย,suspicious,marketplace_risk,synthetic_v3,0.58,thai_english_mix,Web Form,0,0,0,0,0,1,0,0,50,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00766,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย 💬📌,suspicious,marketplace_risk,synthetic_v3,0.45,emoji,SMS,0,0,0,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00818,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 70 บาท มีสัมภาษณ์หน้าร้าน ok?,normal,tu_job_real,synthetic_v3,0.13,slang,X/Twitter,0,0,0,0,1,0,0,1,69,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05612,โปรไฟล์ใหม่มาก แต่บอกว่าเป็นเจ้าหน้าที่มหาลัย pls,suspicious,impersonation_risk,synthetic_v3,0.6,casual,IG DM,0,0,0,0,0,0,0,0,49,thai_english_mix,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05132,ใครเจอบัตรนักศึกษาที่ โรงอาหารกลาง ทักมาหน่อยครับ DM me,normal,tu_general,synthetic_v3,0.03,formal,Discord,0,0,0,0,0,0,0,0,55,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03859, Your  account  has  been  suspended  verify  now  [URL]  ทัก DM,scam,phishing,synthetic_v3,0.98,short_message,Web Form,1,0,0,1,0,1,0,0,64,spacing_noise,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-03697,ราคาถูกกว่าปกติมาก แต่ไม่ให้วิดีโอคอลดูของ 🥺🙏,suspicious,marketplace_risk,synthetic_v3,0.57,formal,Web Form,0,0,0,0,0,0,0,0,45,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04086,ประกาศจากคณะให้กรอกแบบประเมินรายวิชาในระบบทางการ 🚨📌,normal,admin_real,synthetic_v3,0.28,short_message,LINE,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05484,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 😅✅,suspicious,marketplace_risk,synthetic_v3,0.57,casual,IG DM,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03258,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 300 บาทก่อนรับทุน line: @fakeid,scam,fake_scholarship,synthetic_v3,0.9,emoji,Facebook Group,0,0,0,0,1,0,1,0,71,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02331,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย verify pls,normal,tu_marketplace,synthetic_v3,0.02,emoji,IG DM,0,0,0,1,0,0,0,0,58,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06633,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ xxx-x-xxxxx-x ภายในวันนี้ ‼️ ทัก DM,scam,tu_scam,synthetic_v3,0.87,slang,Email,0,0,1,0,1,1,0,0,71,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03214,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง ✅🔥,normal,tu_marketplace,synthetic_v3,0.17,short_message,LINE,0,0,0,0,0,0,0,0,42,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06494,job online รายได้สูง ไม่ต้องมีประสบการณ์ โอนค่าประกันก่อนเริ่มงาน 🥺🚨,scam,job_scam,synthetic_v3,0.91,thai_english_mix,Discord,0,0,0,0,1,0,0,1,68,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-02031,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 100 บาทก่อนรับทุน 💬,scam,fake_scholarship,synthetic_v3,0.87,emoji,Email,0,0,0,0,1,0,1,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04508,มีลิ้ง Google Meet สำหรับประชุมไหมคับ ทัก DM,normal,meeting,synthetic_v3,0.12,formal,X/Twitter,0,0,0,0,0,0,0,0,44,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05126,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ พร้อมเพย์ 08x-xxx-xxxx ภายในวันนี้ 🚨✅,scam,tu_scam,synthetic_v3,0.93,slang,IG DM,0,1,1,0,1,1,0,0,73,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02572,ขอแนวข้อสอบ CS254 หน่อยครับบบ,normal,tu_general,synthetic_v3,0.24,slang,TU Marketplace,0,0,0,0,0,0,0,0,29,repeat_chars,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04753,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา [URL] 🙏💸,scam,phishing,synthetic_v3,0.84,slang,Email,1,0,1,0,0,0,0,0,45,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-06877,นัดรับหน้า ประตูเชียงราก ได้ครับ สะดวกช่วงเย็น 📌💬,normal,tu_marketplace,synthetic_v3,0.03,formal,LINE,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03726,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ bit.ly/example_fake ส่งในกลุ่มได้เลย,scam,fake_scholarship,synthetic_v3,0.92,formal,IG DM,1,0,1,0,1,1,1,0,84,none,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06399,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ tu-form.example.invalid 🚨,scam,fake_scholarship,synthetic_v3,0.89,emoji,TU Marketplace,1,0,1,0,1,1,1,0,73,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01828, คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา  [URL] ,scam,phishing,synthetic_v3,0.83,emoji,Web Form,1,0,1,0,0,0,0,0,45,spacing_noise,มีลิงก์หรือการชวนคลิกลิงก์
+V3-04858,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 😅🚨,suspicious,marketplace_risk,synthetic_v3,0.59,short_message,LINE,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02517,นัดรับหน้า โรงอาหารกลาง ได้ครับ สะดวกช่วงเย็น line: @fakeid,normal,tu_marketplace,synthetic_v3,0.02,short_message,Web Form,0,0,0,0,0,0,0,0,59,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00452,กรุณายืนยัน OTP เพื่อปลดล็อกบัญชีทันที DM me,scam,otp,synthetic_v3,0.81,formal,SMS,0,0,1,1,0,1,0,0,44,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-04909,โอนนมัดจำค่าหอ 300 บาทได้ไหมคับ ทัก DM,normal,tu_marketplace,synthetic_v3,0.28,emoji,Web Form,0,0,0,0,1,0,0,0,38,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04050,รีบโอนก่อนนะ เหลือคนเดียวแล้ว inbox ได้,suspicious,marketplace_risk,synthetic_v3,0.67,thai_english_mix,LINE,0,0,0,0,1,1,0,0,39,typo,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01456, ขอเลขบัญชีพร้อมเพย์หน่อยครับ  จะโอนค่าชีท  ส่งในกลุ่มได้เลย,normal,tu_marketplace,synthetic_v3,0.24,thai_english_mix,X/Twitter,0,0,1,0,1,0,0,0,60,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06472,มีใครขายชีท MA211 บ้างครับ ✅‼️,normal,tu_general,synthetic_v3,0.06,slang,SMS,0,0,0,0,0,0,0,0,30,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03379,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ xxx-x-xxxxx-x ภายในวันนี้ 👍🚨,scam,tu_scam,synthetic_v3,0.89,formal,SMS,0,0,1,0,1,1,0,0,64,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02403,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 🥺📌,suspicious,marketplace_risk,synthetic_v3,0.5,formal,TU Marketplace,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04298,มีใครขายชีท TU100 บ้างครับ 🥺 inbox ได้,normal,tu_general,synthetic_v3,0.11,short_message,Email,0,0,0,0,0,0,0,0,38,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05403,มีใครขายชีท CS332 บ้างคับ,normal,tu_general,synthetic_v3,0.11,casual,IG DM,0,0,0,0,0,0,0,0,25,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01862,ใครเจอบัตรนักศึกษาที่ BRT ทักมาหน่อยครับ pls,normal,tu_general,synthetic_v3,0.24,formal,Email,0,0,0,0,0,0,0,0,44,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04780,job online รายได้สูง ไม่ต้องมีประสบการณ์ โอนค่าประกันก่อนเริ่มงาน ⚠️,scam,job_scam,synthetic_v3,0.84,short_message,Discord,0,0,0,0,1,0,0,1,68,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-01881,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย ASAP inbox ได้,suspicious,marketplace_risk,synthetic_v3,0.49,casual,TU Marketplace,0,0,0,0,1,0,0,0,55,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04574,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา tu-form.example.invalid now,scam,phishing,synthetic_v3,0.82,emoji,Email,1,0,1,0,0,1,0,0,64,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-00824,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ 🙏💬,scam,tu_scam,synthetic_v3,0.87,thai_english_mix,IG DM,0,0,0,0,1,1,0,0,49,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00543,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง inbox ได้,normal,tu_marketplace,synthetic_v3,0.24,short_message,Web Form,0,0,0,0,0,0,0,0,49,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04469,ขายหนังสือ CS222 มือสอง นัดรับ ประตูเชียงราก ได้ line: @fakeid,normal,tu_marketplace,synthetic_v3,0.1,casual,IG DM,0,0,0,0,0,0,0,0,62,repeat_chars,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04313,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม 🔥😅,suspicious,marketplace_risk,synthetic_v3,0.6,formal,X/Twitter,0,0,0,0,0,0,0,0,42,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03835,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง 😅,normal,tu_marketplace,synthetic_v3,0.17,thai_english_mix,TU Marketplace,0,0,0,0,0,0,0,0,41,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03457,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท DM me,normal,tu_marketplace,synthetic_v3,0.22,thai_english_mix,LINE,0,0,1,0,1,0,0,0,46,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00283,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 🔥,suspicious,marketplace_risk,synthetic_v3,0.49,slang,Email,0,0,0,0,1,1,0,0,31,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02038,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 📌✨,scam,marketplace_scam,synthetic_v3,0.96,formal,Facebook Group,0,0,0,0,1,0,0,0,48,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02484,สมัครงาน part-time online จ่ายค่าสมัครก่อน 300 แล้วเริ่มงานได้เลย DM me,scam,job_scam,synthetic_v3,0.93,thai_english_mix,Facebook Group,0,0,0,0,0,0,0,1,71,thai_english_mix,มีบริบทสมัครงาน/รายได้
+V3-05317,ขอแนวข้อสอบ CS254 น่อยคับ,normal,tu_general,synthetic_v3,0.21,emoji,SMS,0,0,0,0,0,0,0,0,25,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00123,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ ⚠️😅,scam,tu_scam,synthetic_v3,0.94,short_message,Facebook Group,0,0,0,0,1,1,0,0,50,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04589,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 📌💬,suspicious,tu_scam_risk,synthetic_v3,0.57,formal,Web Form,0,0,0,0,1,0,0,0,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02807,ระบบ TU แจ้งเตือน ให้ update password ผ่าน forms.example.invalid/fake ด่วน ‼️,scam,phishing,synthetic_v3,0.9,slang,SMS,1,0,0,0,0,1,0,0,77,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06584,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ example.invalid/verify 🥺,scam,fake_scholarship,synthetic_v3,0.81,slang,Email,1,0,1,1,1,1,1,0,72,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05175,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบชที่ tu-form.example.invalid,scam,fake_scholarship,synthetic_v3,0.88,thai_english_mix,SMS,1,0,0,0,1,1,1,0,68,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02458,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล ‼️📌,scam,marketplace_scam,synthetic_v3,0.88,slang,IG DM,0,0,0,0,1,0,0,0,49,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03346,ขายหนังสือ SC135 มือสอง นัดรับ โรงอาหารกลาง ได้ pls inbox ได้,normal,tu_marketplace,synthetic_v3,0.15,short_message,Facebook Group,0,0,0,0,0,0,0,0,61,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02312,นัดรับหน้า คณะวิทย์ ได้ครับ สะดวกช่วงเย็น 🥺 ทัก DM,normal,tu_marketplace,synthetic_v3,0.11,emoji,Discord,0,0,0,0,0,0,0,0,50,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00517,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม ⚠️🔥,suspicious,marketplace_risk,synthetic_v3,0.75,thai_english_mix,X/Twitter,0,0,0,0,0,0,0,0,43,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04932,โอนมัดจำค่าหอ 100 บาทได้ไหมครับ line: @fakeid,normal,tu_marketplace,synthetic_v3,0.19,emoji,Facebook Group,0,0,0,0,1,0,0,0,45,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05440,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 🔥🥺 inbox ได้,normal,meeting,synthetic_v3,0.24,emoji,X/Twitter,1,0,0,0,0,0,0,0,53,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02723,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ verify pls,suspicious,tu_scam_risk,synthetic_v3,0.63,slang,X/Twitter,0,0,0,1,1,0,0,0,58,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04945,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ 🥺 ส่งในกลุ่มได้เลย,normal,tu_marketplace,synthetic_v3,0.17,emoji,Facebook Group,0,0,1,0,1,0,0,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04564,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา tu-form.example.invalid ✨,scam,refund_scam,synthetic_v3,0.98,short_message,Facebook Group,1,0,0,0,1,0,1,0,63,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00562,มีลิงก์ Google Meet สำหรับประชุมไหมครับ ✅,normal,meeting,synthetic_v3,0.28,casual,LINE,1,0,0,0,0,0,0,0,41,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02148,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม 😅🚨,suspicious,otp_risk,synthetic_v3,0.66,emoji,Discord,0,0,0,1,0,0,0,0,41,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05625,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 🔥 inbox ได้,suspicious,marketplace_risk,synthetic_v3,0.59,casual,SMS,0,0,0,0,1,1,0,0,41,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01804,โอนมัดจำค่าหอ 100 บาทได้ไหมครับ 🥺😅,normal,tu_marketplace,synthetic_v3,0.04,thai_english_mix,Facebook Group,0,0,0,0,1,0,0,0,34,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03694,ขอแนวข้อสอบ TU100 หน่อยครับ ok?,normal,tu_general,synthetic_v3,0.24,emoji,LINE,0,0,0,0,0,0,0,0,31,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03493,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม DM me line: @fakeid,suspicious,otp_risk,synthetic_v3,0.55,casual,Web Form,0,0,0,1,0,0,0,0,58,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01807,ใครเจอบัตรนักศึกษาที่ โรงอาหารกลาง ทักมาหน่อยครับ 🚨,normal,tu_general,synthetic_v3,0.24,casual,Discord,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02498,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา [URL] ASAP,scam,refund_scam,synthetic_v3,0.88,slang,Web Form,1,0,0,0,1,0,1,0,48,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03662,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม 👍,suspicious,marketplace_risk,synthetic_v3,0.74,casual,IG DM,0,0,0,0,0,0,0,0,41,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02754,ขายหนังสือ SC135 มือสอง นัดรับ คณะวิทย์ ได้ inbox ได้,normal,tu_marketplace,synthetic_v3,0.12,casual,Email,0,0,0,0,0,0,0,0,53,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05745,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม ⚠️🙏,suspicious,otp_risk,synthetic_v3,0.54,formal,Email,0,0,0,1,0,0,0,0,42,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04052,โปรไฟล์ใหม่มาก แต่บอกว่าเป็นเจ้าหน้าที่มหาลัย ⚠️ ส่งในกลุ่มได้เลย,suspicious,impersonation_risk,synthetic_v3,0.52,slang,X/Twitter,0,0,0,0,0,0,0,0,65,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03562,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 1500 บาทก่อนรับทุน ‼️💬,scam,fake_scholarship,synthetic_v3,0.8,slang,IG DM,0,0,0,0,1,0,1,0,62,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05305,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ 💸👍,scam,impersonation,synthetic_v3,0.9,short_message,X/Twitter,0,0,0,0,0,0,0,0,58,emoji,
+V3-05755,ใครเจอบัตรนักศึกษาที่ คณะวิทย์ ทักมาน่อยครับ,normal,tu_general,synthetic_v3,0.09,short_message,Web Form,0,0,0,0,0,0,0,0,44,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03104,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ example.invalid/verify เพื่อรับของ 📌🙏,scam,delivery_scam,synthetic_v3,0.98,short_message,X/Twitter,1,0,0,1,0,0,0,0,71,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-03429,ขายหนังสือ CS251 มือสอง นัดรับ คณะวิทย์ ได้ 💬,normal,tu_marketplace,synthetic_v3,0.29,slang,Discord,0,0,0,0,0,0,0,0,45,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02501, ขายหนังสือ  SC135  มือสอง  นัดรับ  หน้าโดม  ได้ ,normal,tu_marketplace,synthetic_v3,0.21,short_message,Discord,0,0,0,0,0,0,0,0,49,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03344,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ bit.ly/example_fake DM me,scam,fake_scholarship,synthetic_v3,0.92,slang,Web Form,1,0,1,0,1,1,1,0,73,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04152,คลิกลิ้งนี้เพื่อยืนยันบชนักศึกษา [URL],scam,phishing,synthetic_v3,0.95,formal,Facebook Group,1,0,0,0,0,0,0,0,38,typo,มีลิงก์หรือการชวนคลิกลิงก์
+V3-06402,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม 📌💬,suspicious,otp_risk,synthetic_v3,0.73,slang,Discord,0,0,0,1,0,0,0,0,41,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01407,งานออนไลน์ได้เงินวันละ 8000 ไม่ต้องสัมภาษณ์ สมัครด่วน 👍,scam,job_scam,synthetic_v3,0.94,formal,SMS,0,0,0,0,1,1,0,1,55,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-03581,มีลิงก์ Google Meet สำหรับประชุมไหมครับ 🙏💸,normal,meeting,synthetic_v3,0.03,emoji,SMS,1,0,0,0,0,0,0,0,42,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05518,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ ‼️ inbox ได้,scam,impersonation,synthetic_v3,0.97,slang,TU Marketplace,0,0,0,0,0,0,0,0,68,emoji,
+V3-00408,มีใครขายชีท CS251 บ้างครับ ⚠️,normal,tu_general,synthetic_v3,0.24,formal,X/Twitter,0,0,0,0,0,0,0,0,29,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02960,ระบบ TU แจ้งเตือน ให้ update password ผ่าน forms.example.invalid/fake ด่วน line: @fakeid,scam,phishing,synthetic_v3,0.93,short_message,Facebook Group,1,0,0,0,0,1,0,0,88,none,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06648,มีใครขายชีท CS332 บ้างครับ ✅⚠️,normal,tu_general,synthetic_v3,0.26,slang,IG DM,0,0,0,0,0,0,0,0,30,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06763,ระบบ TU แจ้งเตือน ให้ update password ผ่าน bit.ly/example_fake ด่วน pls,scam,phishing,synthetic_v3,0.94,slang,X/Twitter,1,0,0,0,0,1,0,0,71,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-01866,ราคาถูกกว่าปกติมาก แต่ไม่ให้วิดีโอคอลดูของ 🥺‼️,suspicious,marketplace_risk,synthetic_v3,0.64,formal,Facebook Group,0,0,0,0,0,0,0,0,46,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01068,ขอแนวข้อสอบ CS254 หน่อยครับ DM me,normal,tu_general,synthetic_v3,0.27,thai_english_mix,IG DM,0,0,0,0,0,0,0,0,33,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01040,ขอแนวข้อสอบ SC135 หน่อยครับบบ,normal,tu_general,synthetic_v3,0.15,formal,Email,0,0,0,0,0,0,0,0,29,repeat_chars,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06318,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง ✨🚨,normal,tu_marketplace,synthetic_v3,0.23,formal,TU Marketplace,0,0,0,0,0,0,0,0,42,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01147,ประกาศจากคณะให้กรอกแบบประเมินรายวิชาในระบบทางการ 💬💸,normal,admin_real,synthetic_v3,0.19,emoji,SMS,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03074,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ ASAP line: @fakeid,scam,tu_scam,synthetic_v3,0.95,casual,LINE,0,0,0,0,1,1,0,0,65,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04025,มีใครขายชีท CS251 บ้างครับ ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.22,formal,Web Form,0,0,0,0,0,0,0,0,43,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01074,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ 🚨💬,normal,tu_general,synthetic_v3,0.09,thai_english_mix,Email,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03653,ใครเจอบัตรนักศึกษาที่ SC3 ทักมาหน่อยครับ 😅⚠️,normal,tu_general,synthetic_v3,0.25,slang,Web Form,0,0,0,0,0,0,0,0,44,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02344,ขอโอนนเต็มก่อน เด๋วส่งเลขพัสดุให้,suspicious,marketplace_risk,synthetic_v3,0.73,slang,Email,0,0,0,0,1,0,0,0,33,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03510, ใครเจอบัตรนักศึกษาที่  หน้าโดม  ทักมาหน่อยครับ ,normal,tu_general,synthetic_v3,0.2,thai_english_mix,X/Twitter,0,0,0,0,0,0,0,0,48,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00235,ใครเจอบัตรนักศึกษาที่ หอสมุดป๋วย ทักมาหน่อยครับ now,normal,tu_general,synthetic_v3,0.06,formal,Facebook Group,0,0,0,0,0,1,0,0,51,thai_english_mix,มีคำเร่งเร้า; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03770,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ 💸⚠️ ส่งในกลุ่มได้เลย,suspicious,phishing_risk,synthetic_v3,0.67,formal,SMS,1,0,0,0,0,0,0,0,69,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03959,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ บัญชี xxx123 ภายในวันนี้ ทัก DM,scam,tu_scam,synthetic_v3,0.91,formal,Web Form,0,0,1,0,1,1,0,0,67,none,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01696,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 50 บาท มีสัมภาษณ์หน้าร้าน ✨‼️,normal,tu_job_real,synthetic_v3,0.27,formal,Web Form,0,0,0,0,1,0,0,1,69,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00674,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 💬,suspicious,tu_scam_risk,synthetic_v3,0.6,short_message,X/Twitter,0,0,0,0,1,0,0,0,49,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01864,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา forms.example.invalid/fake ✨ ทัก DM,scam,refund_scam,synthetic_v3,0.88,short_message,Email,1,0,0,0,1,0,1,0,73,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04792,job online รายได้สูง ไม่ต้องมีประสบการณ์ โอนค่าประกันก่อนเริ่มงาน 👍🚨,scam,job_scam,synthetic_v3,0.83,short_message,IG DM,0,0,0,0,1,0,0,1,68,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-05799,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที verify pls inbox ได้,scam,otp,synthetic_v3,0.85,casual,IG DM,0,0,0,1,0,1,0,0,69,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-04726,ขอเลขบัญชีพร้อมเพย์หน่อยครับ จะโอนค่าชีท ✅⚠️,normal,tu_marketplace,synthetic_v3,0.18,slang,Facebook Group,0,0,1,0,1,0,0,0,44,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06294,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 😅,scam,marketplace_scam,synthetic_v3,0.98,formal,Web Form,0,0,1,0,1,0,0,0,45,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02496,ใครเจอบัตรนักศึกษาที่ SC3 ทักมาหน่อยครับ DM me,normal,tu_general,synthetic_v3,0.15,slang,Facebook Group,0,0,0,0,0,0,0,0,46,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03981,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย ok? ส่งในกลุ่มได้เลย,scam,marketplace_scam,synthetic_v3,0.85,emoji,Web Form,0,0,1,0,1,0,0,0,64,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01037,ขายหนังสือ TU100 มือสอง นัดรับ หน้าโดม ได้ 🔥,normal,tu_marketplace,synthetic_v3,0.03,emoji,Discord,0,0,0,0,0,0,0,0,44,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06993,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ ✨💬,suspicious,phishing_risk,synthetic_v3,0.66,formal,TU Marketplace,1,0,0,0,0,0,0,0,51,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01148,ขายหนังสือ TU100 มือสอง นัดรับ ประตูเชียงราก ได้ 👍😅,normal,tu_marketplace,synthetic_v3,0.25,formal,IG DM,0,0,0,0,0,0,0,0,51,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01856,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา example.invalid/verify DM me,scam,phishing,synthetic_v3,0.89,slang,TU Marketplace,1,0,1,1,0,0,0,0,65,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์
+V3-01718,ขายหนังสือ CS222 มือสอง นัดรับ ประตูเชียงราก ได้ pls,normal,tu_marketplace,synthetic_v3,0.17,casual,Discord,0,0,0,0,0,0,0,0,52,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02691,วันนี้ห้องเรียน อาคารเรียนรวม เปิดไหมครับ 🚨⚠️,normal,tu_general,synthetic_v3,0.04,emoji,X/Twitter,0,0,0,0,0,0,0,0,45,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04260,ใครเจอบัตรนักศึกษาที่ SC3 ทักมาหน่อยครับ line: @fakeid,normal,tu_general,synthetic_v3,0.19,short_message,TU Marketplace,0,0,0,0,0,0,0,0,54,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02197,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา bit.ly/example_fake 😅🥺,scam,phishing,synthetic_v3,0.97,casual,Web Form,1,0,1,0,0,0,0,0,59,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-04542,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ ‼️🚨,suspicious,phishing_risk,synthetic_v3,0.6,casual,Facebook Group,0,0,0,0,0,1,0,0,46,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-00606,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม pls ส่งในกลุ่มได้เลย,suspicious,marketplace_risk,synthetic_v3,0.63,formal,TU Marketplace,0,0,0,0,0,0,0,0,60,thai_english_mix,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06423,ของอยู่ต่างจังหวัด  โอนก่อนส่งเท่านั้น  ราคาพิเศษถึงวันนี้,scam,marketplace_scam,synthetic_v3,0.9,thai_english_mix,X/Twitter,0,0,0,0,1,0,0,0,58,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05557,ของถูกมาก แต่ต้องจองภายในวันนี้ ‼️🙏,suspicious,marketplace_risk,synthetic_v3,0.73,short_message,TU Marketplace,0,0,0,0,0,1,0,0,35,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02470,โอนนมัดจำค่าหอ 1000 บาทได้ไหมคับ,normal,tu_marketplace,synthetic_v3,0.23,slang,Email,0,0,0,0,1,0,0,0,32,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02156, คุณได้รับสิทธิ์ทุนพิเศษ  โอนค่าดำเนินการ  300  บาทก่อนรับทุน ,scam,fake_scholarship,synthetic_v3,0.85,slang,LINE,0,0,0,0,1,0,1,0,62,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04037,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ ‼️🙏,suspicious,marketplace_risk,synthetic_v3,0.53,slang,Discord,0,0,0,0,1,0,0,0,38,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05514,กรุณายืนยัน OTP เพื่อปลดล็อกบัญชีทันที 🙏✨,scam,otp,synthetic_v3,0.87,casual,X/Twitter,0,0,1,1,0,1,0,0,41,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-06118,นัดรับหน้า คณะวิทย์ ได้ครับ สะดวกช่วงเย็น ASAP,normal,tu_marketplace,synthetic_v3,0.17,thai_english_mix,Web Form,0,0,0,0,0,0,0,0,46,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03782,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ 🚨,scam,impersonation,synthetic_v3,0.92,emoji,Web Form,0,0,0,0,0,0,0,0,57,emoji,
+V3-01227,อาจารย์ส่ง link zoom ใน classroom แล้วนะ ASAP,normal,meeting,synthetic_v3,0.03,casual,IG DM,1,0,0,0,0,0,0,0,45,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02277,ของถูกมาก  แต่ต้องจองภายในวันนี้,suspicious,marketplace_risk,synthetic_v3,0.55,formal,LINE,0,0,0,0,0,1,0,0,32,spacing_noise,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05648,กรุณายืนยัน OTP เพื่อปลดล็อกบัญชีทันที ⚠️👍,scam,otp,synthetic_v3,0.93,thai_english_mix,LINE,0,0,1,1,0,1,0,0,42,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-03593,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ [URL] เพื่อรับของ 🥺,scam,delivery_scam,synthetic_v3,0.85,emoji,TU Marketplace,1,0,0,0,0,0,0,0,53,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-04699, งานออนไลน์ได้เงินวันละ  5000  ไม่ต้องสัมภาษณ์  สมัครด่วน ,scam,job_scam,synthetic_v3,0.92,formal,IG DM,0,0,0,0,1,1,0,1,58,spacing_noise,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้
+V3-03827,มีใครขายชีท CS254 บ้างครับ ✨,normal,tu_general,synthetic_v3,0.04,thai_english_mix,X/Twitter,0,0,0,0,0,0,0,0,28,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00117,คุณได้รับสิทธิ์ทุนพิเศษ โอนค่าดำเนินการ 500 บาทก่อนรับทุน 💸,scam,fake_scholarship,synthetic_v3,0.84,thai_english_mix,X/Twitter,0,0,0,0,1,0,1,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02218,มีลิงก์ Google Meet สำหรับประชุมไหมครับ pls line: @fakeid,normal,meeting,synthetic_v3,0.24,formal,TU Marketplace,1,0,0,0,0,0,0,0,57,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03364,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ ASAP,normal,tu_marketplace,synthetic_v3,0.08,casual,Discord,0,0,1,0,1,0,0,0,45,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04301,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน 📌💬,suspicious,job_risk,synthetic_v3,0.71,slang,Facebook Group,0,0,0,0,1,0,0,1,52,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05500,สมัครงาน part-time online จ่ายค่าสมัครก่อน 300 แล้วเริ่มงานได้เลย 🔥‼️,scam,job_scam,synthetic_v3,0.98,casual,TU Marketplace,0,0,0,0,0,0,0,1,69,emoji,มีบริบทสมัครงาน/รายได้
+V3-06828,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ ส่งในกลุ่มได้เลย,scam,tu_scam,synthetic_v3,0.9,casual,TU Marketplace,0,0,0,0,1,1,0,0,63,none,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00275,สมัครงาน part-time online จ่ายค่าสมัครก่อน 1000 แล้วเริ่มงานได้เลย ⚠️ inbox ได้,scam,job_scam,synthetic_v3,0.84,slang,IG DM,0,0,0,0,0,0,0,1,79,emoji,มีบริบทสมัครงาน/รายได้
+V3-02329,ใครเจอบัตรนักศึกษาที่ ประตูเชียงราก ทักมาหน่อยครับ,normal,tu_general,synthetic_v3,0.07,formal,LINE,0,0,0,0,0,0,0,0,50,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00560,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ พร้อมเพย์ 08x-xxx-xxxx ภายในวันนี้ ok?,scam,tu_scam,synthetic_v3,0.8,slang,X/Twitter,0,1,1,0,1,1,0,0,74,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05572,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ DM me line: @fakeid,normal,tu_general,synthetic_v3,0.3,casual,Email,0,0,0,0,0,0,0,0,65,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05583,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 📌💬,suspicious,job_risk,synthetic_v3,0.54,thai_english_mix,Facebook Group,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01131,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 💸👍,suspicious,marketplace_risk,synthetic_v3,0.73,slang,X/Twitter,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02946,นัดรับหน้า คณะวิทย์ ได้ครับ สะดวกช่วงเย็น ✅,normal,tu_marketplace,synthetic_v3,0.24,emoji,LINE,0,0,0,0,0,0,0,0,43,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06659,นัดรับหน้า คณะวิทย์ ได้ครับ สะดวกช่วงเย็น now,normal,tu_marketplace,synthetic_v3,0.07,short_message,TU Marketplace,0,0,0,0,0,1,0,0,45,thai_english_mix,มีคำเร่งเร้า; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03338,ใครเจอบัตรนักศึกษาที่ SC3 ทักมาหน่อยครับ 💸😅,normal,tu_general,synthetic_v3,0.29,thai_english_mix,TU Marketplace,0,0,0,0,0,0,0,0,43,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01661,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที 💸✅,scam,otp,synthetic_v3,0.85,formal,Discord,0,0,0,1,0,1,0,0,51,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-02043,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย pls,normal,tu_marketplace,synthetic_v3,0.24,slang,Email,0,0,0,0,0,0,0,0,51,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00744,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ 💬😅,normal,tu_marketplace,synthetic_v3,0.1,formal,Discord,0,0,1,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04720,ขอแนวข้อสอบ MA211 หน่อยครับ ‼️,normal,tu_general,synthetic_v3,0.27,thai_english_mix,Email,0,0,0,0,0,0,0,0,30,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02330,โอนมัดจำค่าหอ 1500 บาทได้ไหมครับ ‼️🙏,normal,tu_marketplace,synthetic_v3,0.24,formal,Facebook Group,0,0,0,0,1,0,0,0,36,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04620,โอนมัดจำค่าหอ 1500 บาทได้ไหมครับ 💬,normal,tu_marketplace,synthetic_v3,0.05,short_message,X/Twitter,0,0,0,0,1,0,0,0,34,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04315,หาคนช่วยงานอีเวนต์ในมอ มีรายละเอียดงานและสถานที่ชัดเจน 🔥📌,normal,tu_job_real,synthetic_v3,0.18,formal,Email,0,0,0,0,0,0,0,1,57,emoji,มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01653,ใครเจอบัตรนักศึกษาที่ SC3 ทักมาหน่อยครับ ✨,normal,tu_general,synthetic_v3,0.25,emoji,SMS,0,0,0,0,0,0,0,0,42,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04054, โปรไฟล์ใหม่มาก  แต่บอกว่าเป็นเจ้าหน้าที่มหาลัย  inbox ได้,suspicious,impersonation_risk,synthetic_v3,0.48,thai_english_mix,Web Form,0,0,0,0,0,0,0,0,58,spacing_noise,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03041, มีคนจองหลายคน  ถ้าเอาโอนมัดจำมาก่อนได้เลย ,suspicious,marketplace_risk,synthetic_v3,0.69,emoji,X/Twitter,0,0,0,0,1,0,0,0,43,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03543,สมัครงานง่ายๆ ได้เงินเร็ว แต่ต้องจ่ายค่าสมัครก่อน now ทัก DM,suspicious,job_risk,synthetic_v3,0.75,casual,TU Marketplace,0,0,0,0,1,1,0,1,60,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01519,ของอยู่ต่างจังหวัด โอนก่อนส่งเท่านั้น ราคาพิเศษถึงวันนี้ 🥺🙏 ทัก DM,scam,marketplace_scam,synthetic_v3,0.92,emoji,SMS,0,0,0,0,1,0,0,0,66,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04885,ขอแนวข้อสอบ EL171 น่อยคับ,normal,tu_general,synthetic_v3,0.23,emoji,Web Form,0,0,0,0,0,0,0,0,25,typo,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04367,มีลิงก์ Google Meet สำหรับประชุมไหมครับ 👍⚠️,normal,meeting,synthetic_v3,0.09,casual,Facebook Group,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00537,ใครเจอบัตรนักศึกษาที่ บร.2 ทักมาหน่อยครับ pls,normal,tu_general,synthetic_v3,0.28,thai_english_mix,SMS,0,0,0,0,0,0,0,0,45,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01666,ใครเจอบัตรนักศึกษาที่ SC3 ทักมาหน่อยครับ 🙏,normal,tu_general,synthetic_v3,0.07,thai_english_mix,TU Marketplace,0,0,0,0,0,0,0,0,42,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04207,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ forms.example.invalid/fake 📌🚨,scam,phishing,synthetic_v3,0.98,casual,IG DM,1,0,1,1,0,1,0,0,71,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06441,บชคุณถูกระงับ กรุณายืนยัันตัวตนทันทีที่ [URL],scam,phishing,synthetic_v3,0.9,thai_english_mix,X/Twitter,1,0,0,0,0,1,0,0,45,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-04529,เจ้าหน้าที่มหาลัยขอ username password เพื่อตรวจสอบสถานะ verify pls,scam,impersonation,synthetic_v3,0.98,slang,TU Marketplace,0,0,0,1,0,0,0,0,66,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน
+V3-00212,หอพักแถวเชียงรากเดือนละไม่เกิน 4500 มีแนะนำไหม 🙏👍,normal,tu_general,synthetic_v3,0.18,formal,X/Twitter,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05388,ทักไลน์อย่างเดียวครับ ไม่ค่อยตอบในกลุ่ม 🙏 line: @fakeid,suspicious,marketplace_risk,synthetic_v3,0.45,slang,Facebook Group,0,0,0,0,0,0,0,0,55,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04951,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 👍‼️,scam,marketplace_scam,synthetic_v3,0.94,slang,Web Form,0,0,1,0,1,0,0,0,47,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05978,ใครเจอบัตรนักศึกษาที่ โรงอาหารกลาง ทักมาหน่อยครับ ทัก DM,normal,tu_general,synthetic_v3,0.06,formal,SMS,0,0,0,0,0,0,0,0,56,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06571,โอนเต็มก่อนเท่านั้น ไม่รับนัด ไม่รับวิดีโอคอล 🔥🙏,scam,marketplace_scam,synthetic_v3,0.95,casual,Web Form,0,0,0,0,1,0,0,0,48,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04381,อาจารย์ส่ง link zoom ใน classroom แล้วนะ 😅🔥,normal,meeting,synthetic_v3,0.16,thai_english_mix,Facebook Group,1,0,0,0,0,0,0,0,43,emoji,มีลิงก์หรือการชวนคลิกลิงก์; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04867,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 📌🙏,suspicious,marketplace_risk,synthetic_v3,0.69,casual,X/Twitter,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04521,ทักไลน์อย่างเดียวครับ  ไม่ค่อยตอบในกลุ่ม ส่งในกลุ่มได้เลย,suspicious,marketplace_risk,synthetic_v3,0.47,slang,LINE,0,0,0,0,0,0,0,0,57,spacing_noise,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03498,ใครเจอบัตรนักศึกษาที่ ประตูเชียงราก ทักมาหน่อยครับ DM me,normal,tu_general,synthetic_v3,0.14,formal,X/Twitter,0,0,0,0,0,0,0,0,56,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00796,ขายหนังสือ CS332 มือสอง นัดรับ หอสมุดป๋วย ได้ 😅🚨,normal,tu_marketplace,synthetic_v3,0.14,slang,X/Twitter,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01747,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ bit.ly/example_fake เพื่อรับของ,scam,delivery_scam,synthetic_v3,0.99,short_message,Discord,1,0,0,0,0,0,0,0,65,none,มีลิงก์หรือการชวนคลิกลิงก์
+V3-01536,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา [URL] 😅✨,scam,phishing,synthetic_v3,0.97,short_message,Email,1,0,1,0,0,0,0,0,45,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-00518,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา [URL] 👍,scam,phishing,synthetic_v3,0.92,short_message,SMS,1,0,1,0,0,0,0,0,44,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-05248,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 70 บาท มีสัมภาษณ์หน้าร้าน ✅,normal,tu_job_real,synthetic_v3,0.03,slang,IG DM,0,0,0,0,1,0,0,1,67,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06358,มีลิงก์ให้กรอกข้อมูลเพื่อรับสิทธิ์ ลองเช็คก่อนนะ now,suspicious,phishing_risk,synthetic_v3,0.62,short_message,LINE,1,0,0,0,0,1,0,0,52,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04594,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ bit.ly/example_fake inbox ได้,scam,fake_scholarship,synthetic_v3,0.95,casual,Email,1,0,1,0,1,1,1,0,77,none,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-02371,ระบบ TU แจ้งเตือน ให้ update password ผ่าน forms.example.invalid/fake ด่วน 💸✨,scam,phishing,synthetic_v3,0.85,slang,Discord,1,0,0,0,0,1,0,0,77,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-01342,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ forms.example.invalid/fake 😅📌,scam,fake_scholarship,synthetic_v3,0.94,slang,Facebook Group,1,0,1,0,1,1,1,0,77,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06814,หอพักแถวเชียงรากเดือนละไม่เกิน 5000 มีแนะนำไหม 📌😅,normal,tu_general,synthetic_v3,0.03,emoji,Email,0,0,0,0,0,0,0,0,49,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05800,กรุณายืนยััน OTP เพื่อปลดล็อกบชทันที,scam,otp,synthetic_v3,0.9,casual,Web Form,0,0,0,1,0,1,0,0,36,typo,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-04419,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 50 บาท มีสัมภาษณ์หน้าร้าน 😅‼️ inbox ได้,normal,tu_job_real,synthetic_v3,0.24,emoji,TU Marketplace,0,0,0,0,1,0,0,1,79,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05320,หอพักแถวเชียงรากเดือนละไม่เกิน 4000 มีแนะนำไหม ✅,normal,tu_general,synthetic_v3,0.14,emoji,IG DM,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05793, รับทุนการศึกษาเร่งด่วน  กรอกข้อมูลและเลขบัญชีที่  forms.example.invalid/fake  ส่งในกลุ่มได้เลย,scam,fake_scholarship,synthetic_v3,0.86,thai_english_mix,SMS,1,0,1,0,1,1,1,0,95,spacing_noise,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01613,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ [URL] เพื่อรับของ 🙏,scam,delivery_scam,synthetic_v3,0.8,thai_english_mix,Email,1,0,0,0,0,0,0,0,53,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-04629,ของถูกมาก แต่ต้องจองภายในวันนี้ ⚠️‼️,suspicious,marketplace_risk,synthetic_v3,0.73,short_message,Email,0,0,0,0,0,1,0,0,36,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01237,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 🔥✨,scam,marketplace_scam,synthetic_v3,0.93,emoji,LINE,0,0,1,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01231,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล 🙏,suspicious,tu_scam_risk,synthetic_v3,0.54,emoji,X/Twitter,0,0,0,0,1,1,1,0,38,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02973,ส่งเลขบัญชีมา เดี๋ยวโอนค่าหนังสือให้ครับ ✅,normal,tu_marketplace,synthetic_v3,0.13,short_message,Email,0,0,1,0,1,0,0,0,42,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02981,ราคาถูกกว่าปกติมาก แต่ไม่ให้วิดีโอคอลดูของ 💸👍,suspicious,marketplace_risk,synthetic_v3,0.53,thai_english_mix,Discord,0,0,0,0,0,0,0,0,45,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03242,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย ok?,scam,marketplace_scam,synthetic_v3,0.99,slang,Facebook Group,0,0,1,0,1,0,0,0,47,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06343,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ บัญชี xxx123 ภายในวันนี้ ✨,scam,tu_scam,synthetic_v3,0.92,slang,Email,0,0,1,0,1,1,0,0,62,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00595,ใครเจอบัตรนักศึกษาที่ คณะวิทย์ ทักมาหน่อยครับ ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.05,casual,TU Marketplace,0,0,0,0,0,0,0,0,62,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03432,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 50 บาท มีสัมภาษณ์หน้าร้าน 💸,normal,tu_job_real,synthetic_v3,0.12,formal,Facebook Group,0,0,0,0,1,0,0,1,67,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05574,ระบบ TU แจ้งเตือน ให้ update password ผ่าน bit.ly/example_fake ด่วน,scam,phishing,synthetic_v3,0.88,casual,X/Twitter,1,0,0,0,0,1,0,0,67,repeat_chars,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-03725,ขาย iPad ใช้เรียน นัดรับในมอได้ เช็คของก่อนจ่าย 📌🔥 ทัก DM,normal,tu_marketplace,synthetic_v3,0.21,casual,TU Marketplace,0,0,0,0,0,0,0,0,57,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00246,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ [URL] 💬 ส่งในกลุ่มได้เลย,scam,fake_scholarship,synthetic_v3,0.86,slang,SMS,1,0,1,0,1,1,1,0,72,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05293, Your  account  has  been  suspended  verify  now  bit.ly/example_fake ,scam,phishing,synthetic_v3,0.95,formal,LINE,1,0,0,1,0,1,0,0,71,spacing_noise,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-05176,ใครเจอบัตรนักศึกษาที่ บร.2 ทักมาหน่อยครับ 💸,normal,tu_general,synthetic_v3,0.29,emoji,SMS,0,0,0,0,0,0,0,0,43,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05371,คลิกลิงก์นี้เพื่อยืนยันบัญชีนักศึกษา forms.example.invalid/fake 🥺 ทัก DM,scam,phishing,synthetic_v3,0.89,emoji,Facebook Group,1,0,1,0,0,0,0,0,72,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-00058,Your account has been suspended verify now bit.ly/example_fake DM me,scam,phishing,synthetic_v3,0.82,emoji,LINE,1,0,0,1,0,1,0,0,68,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-03094,งานออนไลน์รายได้สูงมาก ไม่ต้องสัมภาษณ์ แค่ทักแชท 🔥👍,suspicious,job_risk,synthetic_v3,0.57,casual,LINE,0,0,0,0,1,0,0,1,51,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01504,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ ✅🚨,suspicious,phishing_risk,synthetic_v3,0.66,slang,X/Twitter,0,0,0,0,0,1,0,0,45,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06807,แอดมินคณะขอค่าจองสิทธิ์สอบ โอนมาที่ xxx-x-xxxxx-x ภายในวันนี้ 🙏📌,scam,tu_scam,synthetic_v3,0.93,slang,Discord,0,0,1,0,1,1,0,0,64,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00147,รีบโอนก่อนนะ เหลือคนเดียวแล้ว ok?,suspicious,marketplace_risk,synthetic_v3,0.5,short_message,SMS,0,0,0,0,1,1,0,0,33,thai_english_mix,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03186,นัดรับหน้า หน้าโดม ได้ครับ สะดวกช่วงเย็น ✅📌,normal,tu_marketplace,synthetic_v3,0.06,thai_english_mix,X/Twitter,0,0,0,0,0,0,0,0,43,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04308,มีใครขายชีท TU100 บ้างครับ ✨,normal,tu_general,synthetic_v3,0.2,short_message,IG DM,0,0,0,0,0,0,0,0,28,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03076,ขายหนังสือ SC135 มือสอง นัดรับ SC3 ได้ now,normal,tu_marketplace,synthetic_v3,0.05,formal,X/Twitter,0,0,0,0,0,1,0,0,42,thai_english_mix,มีคำเร่งเร้า; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02665,วันนี้ห้องเรียน คณะวิทย์ เปิดไหมครับ 💬🚨,normal,tu_general,synthetic_v3,0.17,formal,LINE,0,0,0,0,0,0,0,0,39,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00915,สมัครงาน part-time online จ่ายค่าสมัครก่อน 1000 แล้วเริ่มงานได้เลย now,scam,job_scam,synthetic_v3,0.92,slang,SMS,0,0,0,0,0,1,0,1,70,thai_english_mix,มีคำเร่งเร้า; มีบริบทสมัครงาน/รายได้
+V3-04284,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ 💸🙏,suspicious,marketplace_risk,synthetic_v3,0.47,formal,Facebook Group,0,0,0,0,1,0,0,0,46,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03888,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ 😅✨,normal,tu_general,synthetic_v3,0.07,thai_english_mix,Web Form,0,0,0,0,0,0,0,0,48,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-05011,บอกว่ามีทุนพิเศษแต่ต้องรีบกรอกข้อมูล inbox ได้,suspicious,tu_scam_risk,synthetic_v3,0.51,thai_english_mix,Discord,0,0,0,0,1,1,1,0,46,none,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06654,มีใครขายชีท TU100 บ้างครับ ASAP,normal,tu_general,synthetic_v3,0.15,short_message,SMS,0,0,0,0,0,0,0,0,31,thai_english_mix,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-01543,ของถูกมาก  แต่ต้องจองภายในวันนี้ inbox ได้,suspicious,marketplace_risk,synthetic_v3,0.5,thai_english_mix,Discord,0,0,0,0,0,1,0,0,42,spacing_noise,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02662,ระบบแจ้งให้ยืนยันข้อมูลบางอย่างภายในวันนี้ ✨📌,suspicious,phishing_risk,synthetic_v3,0.67,slang,TU Marketplace,0,0,0,0,0,1,0,0,45,emoji,มีคำเร่งเร้า; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05682,ขอแนวข้อสอบ CS332 หน่อยครับ now,normal,tu_general,synthetic_v3,0.13,thai_english_mix,LINE,0,0,0,0,0,1,0,0,31,thai_english_mix,มีคำเร่งเร้า; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00097,ขอเลขบชพร้อมเพย์น่อยคับ จะโอนค่าชีท inbox ได้,normal,tu_marketplace,synthetic_v3,0.25,short_message,LINE,0,0,1,0,1,0,0,0,45,typo,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00388,โอนมัดจำค่าหอ  500  บาทได้ไหมครับ,normal,tu_marketplace,synthetic_v3,0.09,emoji,Email,0,0,0,0,1,0,0,0,33,spacing_noise,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02727,โปรไฟล์ใหม่มาก แต่บอกว่าเป็นเจ้าหน้าที่มหาลัย ‼️👍,suspicious,impersonation_risk,synthetic_v3,0.59,slang,X/Twitter,0,0,0,0,0,0,0,0,49,emoji,มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02100,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ tu-form.example.invalid DM me,scam,phishing,synthetic_v3,0.89,thai_english_mix,LINE,1,0,1,1,0,1,0,0,71,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-06776,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ 💸🚨,scam,tu_scam,synthetic_v3,0.82,formal,Email,0,0,0,0,1,1,0,0,49,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06911,ระบบ TU แจ้งเตือน ให้ update password ผ่าน bit.ly/example_fake ด่วน line: @fakeid,scam,phishing,synthetic_v3,0.88,thai_english_mix,SMS,1,0,0,0,0,1,0,0,81,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-05754,ร้านกาแฟแถวรังสิตรับพาร์ทไทม์ ชั่วโมงละ 50 บาท มีสัมภาษณ์หน้าร้าน 👍,normal,tu_job_real,synthetic_v3,0.1,casual,Facebook Group,0,0,0,0,1,0,0,1,67,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีบริบทสมัครงาน/รายได้; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06520,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 🥺,suspicious,marketplace_risk,synthetic_v3,0.53,slang,Email,0,0,0,0,1,1,0,0,31,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04674,รับหิ้วของจากญี่ปุ่น สนใจทักได้ นัดรับได้ในมอ now ทัก DM,normal,tu_general,synthetic_v3,0.1,short_message,Email,0,0,0,0,0,1,0,0,56,thai_english_mix,มีคำเร่งเร้า; บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-03757,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ bit.ly/example_fake เพื่อรับของ now,scam,delivery_scam,synthetic_v3,0.81,casual,Facebook Group,1,0,0,0,0,1,0,0,69,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-02167,บัญชีนี้ของแฟนเราเอง ปลอดภัยแน่นอน โอนมาเลย 🙏,scam,marketplace_scam,synthetic_v3,0.9,formal,IG DM,0,0,1,0,1,0,0,0,45,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-01447,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ pls inbox ได้,suspicious,tu_scam_risk,synthetic_v3,0.58,slang,Email,0,0,0,0,1,0,0,0,61,thai_english_mix,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-03707,มีคนขอรหัสยืนยัน บอกว่าเป็นแอดมินกลุ่ม 🚨⚠️,suspicious,otp_risk,synthetic_v3,0.62,short_message,SMS,0,0,0,1,0,0,0,0,42,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04119,ไม่สะดวกนัดรับ ขอส่งอย่างเดียว โอนก่อนส่งนะ ✨👍 line: @fakeid,suspicious,marketplace_risk,synthetic_v3,0.64,short_message,Facebook Group,0,0,0,0,1,0,0,0,60,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01903,ขอแนวข้อสอบ TU100 หน่อยครับ ทัก DM,normal,tu_general,synthetic_v3,0.03,short_message,Email,0,0,0,0,0,0,0,0,34,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04317,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย 🚨🙏,suspicious,marketplace_risk,synthetic_v3,0.58,slang,IG DM,0,0,0,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06632,รีบโอนก่อนนะ เหลือคนเดียวแล้ว 🔥😅,suspicious,marketplace_risk,synthetic_v3,0.59,thai_english_mix,IG DM,0,0,0,0,1,1,0,0,32,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-04940,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ bit.ly/example_fake verify pls ส่งในกลุ่มได้เลย,scam,fake_scholarship,synthetic_v3,0.9,formal,Email,1,0,1,1,1,1,1,0,95,thai_english_mix,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-04014,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา tu-form.example.invalid 🚨🥺,scam,refund_scam,synthetic_v3,0.89,casual,Discord,1,0,0,0,1,0,1,0,64,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05194,วันนี้ห้องเรียน  หอสมุดป๋วย  เปิดไหมครับ ทัก DM,normal,tu_general,synthetic_v3,0.2,emoji,TU Marketplace,0,0,0,0,0,0,0,0,47,spacing_noise,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-00648,ระบบ TU แจ้งเตือน ให้ update password ผ่าน tu-form.example.invalid ด่วน DM me ทัก DM,scam,phishing,synthetic_v3,0.92,formal,Discord,1,0,0,0,0,1,0,0,84,thai_english_mix,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-02252,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ inbox ได้,suspicious,tu_scam_risk,synthetic_v3,0.48,thai_english_mix,Discord,0,0,0,0,1,0,0,0,57,none,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05558,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบัญชีที่ [URL] 🥺‼️,scam,fake_scholarship,synthetic_v3,0.93,formal,SMS,1,0,1,0,1,1,1,0,57,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-05624,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ ✅📌,suspicious,tu_scam_risk,synthetic_v3,0.66,formal,LINE,0,0,0,0,1,0,0,0,50,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-02419,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ tu-form.example.invalid ✅,scam,phishing,synthetic_v3,0.89,slang,X/Twitter,1,0,1,1,0,1,0,0,67,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-03192,รหัสยืนยันถูกส่งไปแล้ว กรุณาแจ้งรหัสภายใน 5 นาที ✅🔥 ส่งในกลุ่มได้เลย,scam,otp,synthetic_v3,0.8,casual,IG DM,0,0,0,1,0,1,0,0,68,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีคำเร่งเร้า
+V3-00526,รับทุนการศึกษาเร่งด่วน กรอกข้อมูลและเลขบชที่ bit.ly/example_fake,scam,fake_scholarship,synthetic_v3,0.87,short_message,Facebook Group,1,0,0,0,1,1,1,0,64,typo,มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-06468,พัสดุติดปัญหา ชำระค่าธรรมเนียมที่ bit.ly/example_fake เพื่อรับของ 📌,scam,delivery_scam,synthetic_v3,0.96,slang,Web Form,1,0,0,0,0,0,0,0,67,emoji,มีลิงก์หรือการชวนคลิกลิงก์
+V3-06281,ของอยู่ต่างจังหวัด โอนก่อนส่งเท่านั้น ราคาพิเศษถึงวันนี้ ✨🚨,scam,marketplace_scam,synthetic_v3,0.94,thai_english_mix,IG DM,0,0,0,0,1,0,0,0,59,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-03736,มีคนจองหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย 💸🙏,suspicious,marketplace_risk,synthetic_v3,0.47,formal,Email,0,0,0,0,1,0,0,0,43,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-06201,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา bit.ly/example_fake 🚨,scam,refund_scam,synthetic_v3,0.94,slang,IG DM,1,0,0,0,1,0,1,0,59,emoji,มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00466,สมัครงาน part-time online จ่ายค่าสมัครก่อน 1500 แล้วเริ่มงานได้เลย ASAP,scam,job_scam,synthetic_v3,0.99,slang,LINE,0,0,0,0,0,0,0,1,71,thai_english_mix,มีบริบทสมัครงาน/รายได้
+V3-03891,บัญชีคุณถูกระงับ กรุณายืนยันตัวตนทันทีที่ example.invalid/verify 🔥🚨,scam,phishing,synthetic_v3,0.88,formal,TU Marketplace,1,0,1,1,0,1,0,0,67,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-02679,กดลิงก์รับเงินคืนค่าธรรมเนียมการศึกษา example.invalid/verify 🔥⚠️ line: @fakeid,scam,refund_scam,synthetic_v3,0.92,slang,SMS,1,0,0,1,1,0,1,0,78,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00116,ใครเจอบัตรนักศึกษาที่ ประตูเชียงราก ทักมาหน่อยครับ 😅⚠️ line: @fakeid,normal,tu_general,synthetic_v3,0.03,emoji,Facebook Group,0,0,0,0,0,0,0,0,68,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-04631,รุ่นพี่ฝากบอกให้โอนค่าชีทด่วน ไม่งั้นหมดสิทธิ์ ✨🔥,scam,tu_scam,synthetic_v3,0.91,slang,IG DM,0,0,0,0,1,1,0,0,49,emoji,มีคำเร่งเร้า; มีบริบทเกี่ยวกับเงิน/โอน/บัญชี
+V3-00750,มีคนจองงหลายคน ถ้าเอาโอนมัดจำมาก่อนได้เลย ทัก DM,suspicious,marketplace_risk,synthetic_v3,0.75,emoji,IG DM,0,0,0,0,1,0,0,0,48,repeat_chars,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-05674,สมัครงาน part-time online จ่ายค่าสมัครก่อน 100 แล้วเริ่มงานได้เลย,scam,job_scam,synthetic_v3,0.93,short_message,TU Marketplace,0,0,0,0,0,0,0,1,65,none,มีบริบทสมัครงาน/รายได้
+V3-02417,ระบบ TU แจ้งเตือน ให้ update password ผ่าน example.invalid/verify ด่วน 🙏😅,scam,phishing,synthetic_v3,0.82,formal,Email,1,0,0,1,0,1,0,0,73,emoji,พบคำเกี่ยวกับ OTP/ยืนยันตัวตน; มีลิงก์หรือการชวนคลิกลิงก์; มีคำเร่งเร้า
+V3-02889,อ้างว่าเป็นรุ่นพี่คณะ ขอให้โอนเงินช่วยจองสิทธิ์ 😅,suspicious,tu_scam_risk,synthetic_v3,0.69,short_message,Facebook Group,0,0,0,0,1,0,0,0,49,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด
+V3-01665,ขอแนวข้อสอบ CS222 หน่อยครับ ส่งในกลุ่มได้เลย,normal,tu_general,synthetic_v3,0.28,casual,Email,0,0,0,0,0,0,0,0,44,none,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-02332,รับซื้อเครื่องคิดเลขมือสอง ขอราคาไม่แรง 💬🥺,normal,tu_marketplace,synthetic_v3,0.13,emoji,Web Form,0,0,0,0,0,0,0,0,42,emoji,บริบททั่วไปหรือมีการนัดรับ/ตรวจสอบได้
+V3-06666,ขอโอนเต็มก่อน เดี๋ยวส่งเลขพัสดุให้ 💬🔥,suspicious,marketplace_risk,synthetic_v3,0.71,slang,Facebook Group,0,0,0,0,1,0,0,0,37,emoji,มีบริบทเกี่ยวกับเงิน/โอน/บัญชี; มีสัญญาณเสี่ยงแต่หลักฐานยังไม่ชัด

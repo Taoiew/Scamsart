@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TIME TU Secure System Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="brand">
+          <div class="brand-mark">TU</div>
+          <div>
+            <p class="brand-name">TIME Secure</p>
+            <p class="brand-subtitle">Threat Intelligence for Messages</p>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <button class="nav-item active" data-page="overview" type="button"><span class="nav-icon">01</span><span>Overview</span></button>
+          <button class="nav-item" data-page="scanner" type="button"><span class="nav-icon">02</span><span>Text Scanner</span></button>
+          <button class="nav-item" data-page="email" type="button"><span class="nav-icon">03</span><span>Email Demo</span></button>
+          <button class="nav-item" data-page="line" type="button"><span class="nav-icon">04</span><span>LINE Chat Demo</span></button>
+          <button class="nav-item" data-page="dashboard" type="button"><span class="nav-icon">05</span><span>Dashboard</span></button>
+          <button class="nav-item" data-page="extension" type="button"><span class="nav-icon">06</span><span>Extension</span></button>
+          <button class="nav-item" data-page="explanation" type="button"><span class="nav-icon">07</span><span>Result Explanation</span></button>
+          <button class="nav-item" data-page="obfuscation" type="button"><span class="nav-icon">08</span><span>Obfuscation Demo</span></button>
+        </nav>
+
+        <div class="system-pill">
+          <span class="status-dot"></span>
+          <div>
+            <strong>Prototype Mode</strong>
+            <small>API latency 184 ms</small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">TIME TU Secure System</p>
+            <h1 id="pageTitle">Home / Overview</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-btn compact" id="sampleSafe" type="button">Load Safe Sample</button>
+            <button class="primary-btn compact" id="sampleRisk" type="button">Load Risk Sample</button>
+          </div>
+        </header>
+
+        <section class="page active" id="overview">
+          <div class="overview-grid">
+            <div class="intro-panel">
+              <p class="eyebrow">Live Detection Workflow</p>
+              <h2>ระบบช่วยประเมินความเสี่ยงจากข้อความ Email, Browser Extension และ LINE</h2>
+              <p>
+                Demo นี้จำลองการทำงานจริงตั้งแต่ Content Extraction, Preprocessing, Feature & Risk Analyzer,
+                ML Inference, Risk Scoring จนถึง Result UI และ feedback loop สำหรับปรับปรุง dataset
+              </p>
+              <div class="metric-strip">
+                <div><span>Model</span><strong>WangchanBERTa</strong><small>active baseline</small></div>
+                <div><span>Accuracy</span><strong>96.2%</strong><small>validation set</small></div>
+                <div><span>Recall</span><strong>93.8%</strong><small>phishing class</small></div>
+              </div>
+            </div>
+            <div class="architecture-panel">
+              <div class="panel-title">
+                <strong>System Architecture</strong>
+                <span>Browser / LINE / Email to Result API</span>
+              </div>
+              <img src="../system diagram.png" alt="System architecture diagram" />
+            </div>
+          </div>
+
+          <div class="pipeline">
+            <article><span>1</span><h3>Extract</h3><p>ดึง subject, sender, body, URLs และ metadata จากช่องทางที่ใช้งาน</p></article>
+            <article><span>2</span><h3>Normalize</h3><p>ทำ text cleaning, Thai tokenization และ unicode normalization</p></article>
+            <article><span>3</span><h3>Analyze</h3><p>ตรวจ URL pattern, obfuscation, keyword และพฤติกรรมเร่งให้ทำรายการ</p></article>
+            <article><span>4</span><h3>Explain</h3><p>ส่งผล Safe, Suspicious หรือ Phishing พร้อม confidence และเหตุผล</p></article>
+          </div>
+        </section>
+
+        <section class="page" id="scanner">
+          <div class="tool-layout">
+            <div class="scan-input">
+              <div class="section-heading">
+                <p class="eyebrow">Ad-hoc Analysis</p>
+                <h2>Text Scanner</h2>
+                <span>วางข้อความที่ต้องการตรวจสอบ ระบบจะจำลองการวิเคราะห์แบบ backend API</span>
+              </div>
+              <textarea id="scannerText" aria-label="Text to scan" spellcheck="false"></textarea>
+              <div class="toolbar">
+                <button class="primary-btn" id="runScan" type="button">Scan Text</button>
+                <button class="ghost-btn" id="clearScan" type="button">Clear</button>
+              </div>
+            </div>
+            <div class="result-panel" id="scannerResult"></div>
+          </div>
+        </section>
+
+        <section class="page" id="email">
+          <div class="email-workspace">
+            <aside class="email-list-panel">
+              <div class="section-heading">
+                <p class="eyebrow">Mailbox Queue</p>
+                <h2>Messages</h2>
+              </div>
+              <button class="email-list-item active" type="button">
+                <span class="risk-badge bad">High Risk</span>
+                <strong>แจ้งเตือนบัญชีถูกระงับ</strong>
+                <small>finance-tu-support.com</small>
+              </button>
+              <button class="email-list-item" type="button">
+                <span class="risk-badge safe">Safe</span>
+                <strong>แจ้งตารางเรียนใหม่</strong>
+                <small>registrar.tu.ac.th</small>
+              </button>
+              <button class="email-list-item" type="button">
+                <span class="risk-badge warn">Suspicious</span>
+                <strong>ยืนยันสิทธิ์รับเงินช่วยเหลือ</strong>
+                <small>tu-grant-service.info</small>
+              </button>
+            </aside>
+            <div class="email-client">
+              <div class="mail-header">
+                <div>
+                  <p class="eyebrow">Mailbox Simulation</p>
+                  <h2>Inbox Preview</h2>
+                </div>
+                <button class="primary-btn compact" id="scanEmail" type="button">Analyze Email</button>
+              </div>
+              <div class="email-card">
+                <div class="email-meta">
+                  <span>From</span><strong id="emailSender">finance-tu-support.com</strong>
+                  <span>Subject</span><strong id="emailSubject">แจ้งเตือนบัญชีถูกระงับ กรุณายืนยันตัวตน</strong>
+                  <span>Received</span><strong>Today, 09:42</strong>
+                </div>
+                <div class="technical-checks">
+                  <div><span>Sender Domain Check</span><strong class="check-fail">Failed</strong></div>
+                  <div><span>URL Reputation</span><strong class="check-risk">Risky / Unknown</strong></div>
+                  <div><span>Attachment</span><strong>None</strong></div>
+                </div>
+                <p id="emailBody">
+                  ระบบตรวจพบรายการผิดปกติในบัญชีของคุณ กรุณากดยืนยันข้อมูลภายใน 24 ชั่วโมง
+                  มิฉะนั้นบัญชีจะถูกระงับทันที https://tu-secure-login.verify-now.com
+                </p>
+              </div>
+            </div>
+            <div class="result-panel" id="emailResult"></div>
+          </div>
+        </section>
+
+        <section class="page" id="line">
+          <div class="line-layout">
+            <div class="chat-console">
+              <div class="chat-header">
+                <div>
+                  <p class="eyebrow">LINE OA / LIFF</p>
+                  <h2>Chat Inspection</h2>
+                </div>
+                <span>Session #LN-4281</span>
+              </div>
+              <div class="chat-feed" id="chatFeed">
+                <div class="bubble other">สวัสดีครับ ผมจากฝ่ายทุนการศึกษา TU</div>
+                <div class="bubble other risk"><span class="message-warning">Suspicious message detected</span>คุณได้รับสิทธิ์เงินช่วยเหลือ 8,500 บาท ส่งเลขบัญชีและ OTP เพื่อยืนยันสิทธิ์ทันที</div>
+                <div class="bubble me">ต้องส่ง OTP ด้วยเหรอคะ?</div>
+                <div class="bot-response hidden" id="lineBotResponse">
+                  <strong>TIME Secure Bot</strong>
+                  <p>ข้อความนี้มีความเสี่ยง เนื่องจากมีการขอ OTP และเสนอเงินช่วยเหลือ</p>
+                  <p>แนะนำ: อย่าส่ง OTP และตรวจสอบกับหน่วยงานโดยตรง</p>
+                </div>
+              </div>
+              <div class="chat-actions">
+                <button class="primary-btn compact" id="scanLine" type="button">Scan Chat</button>
+                <button class="ghost-btn compact" id="addLineRisk" type="button">Add Risk Msg</button>
+              </div>
+            </div>
+            <div class="result-panel" id="lineResult"></div>
+          </div>
+        </section>
+
+        <section class="page" id="dashboard">
+          <div class="dashboard-grid">
+            <article class="kpi"><span>Total Scans</span><strong>12,480</strong><small>+18% this week</small></article>
+            <article class="kpi"><span>High Risk</span><strong>2,146</strong><small>17.1% of traffic</small></article>
+            <article class="kpi"><span>Review Queue</span><strong>318</strong><small>needs analyst feedback</small></article>
+            <article class="kpi"><span>Avg Latency</span><strong>184ms</strong><small>Result API</small></article>
+          </div>
+
+          <div class="analytics-grid">
+            <section class="analysis-panel">
+              <div class="section-heading">
+                <p class="eyebrow">Model Performance</p>
+                <h2>Evaluation Snapshot</h2>
+                <span>Evaluation set: Thai scam, phishing, normal, and obfuscated messages · Test size: 1,200 samples · Model: WangchanBERTa + Risk Scoring Engine</span>
+              </div>
+              <div class="bar-list">
+                <div class="bar-row"><span>Accuracy</span><div><i style="width:96%"></i></div><strong>96.2%</strong></div>
+                <div class="bar-row"><span>Precision</span><div><i style="width:94%"></i></div><strong>94.4%</strong></div>
+                <div class="bar-row"><span>Recall</span><div><i style="width:93%"></i></div><strong>93.8%</strong></div>
+                <div class="bar-row"><span>F1 Score</span><div><i style="width:91%"></i></div><strong>91.0%</strong></div>
+              </div>
+            </section>
+            <section class="analysis-panel">
+              <div class="section-heading">
+                <p class="eyebrow">Risk Distribution</p>
+                <h2>Latest Detection Mix</h2>
+              </div>
+              <div class="donut" aria-label="Risk distribution chart"><span>12.4K</span></div>
+              <div class="legend">
+                <span><i class="safe"></i>Safe</span>
+                <span><i class="warn"></i>Suspicious</span>
+                <span><i class="bad"></i>Phishing</span>
+              </div>
+            </section>
+          </div>
+
+          <section class="analysis-panel events-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Confusion Matrix</p>
+              <h2>Actual vs Predicted</h2>
+            </div>
+            <table class="matrix-table">
+              <thead><tr><th>Actual / Predicted</th><th>Safe</th><th>Suspicious</th><th>Phishing</th></tr></thead>
+              <tbody>
+                <tr><th>Safe</th><td>420</td><td>18</td><td>7</td></tr>
+                <tr><th>Suspicious</th><td>22</td><td>310</td><td>35</td></tr>
+                <tr><th>Phishing</th><td>9</td><td>28</td><td>351</td></tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section class="analysis-panel events-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Recent Events</p>
+              <h2>Detection Log</h2>
+            </div>
+            <table>
+              <thead><tr><th>Time</th><th>Source</th><th>Risk</th><th>Reason</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>09:42</td><td>Email</td><td><span class="table-badge bad">91</span></td><td>Fake login domain, OTP request</td><td>Blocked</td></tr>
+                <tr><td>09:38</td><td>LINE</td><td><span class="table-badge warn">58</span></td><td>Prize claim language</td><td>Review</td></tr>
+                <tr><td>09:31</td><td>Browser</td><td><span class="table-badge safe">12</span></td><td>University announcement</td><td>Allowed</td></tr>
+              </tbody>
+            </table>
+          </section>
+        </section>
+
+        <section class="page" id="extension">
+          <div class="browser">
+            <div class="browser-bar">
+              <span></span><span></span><span></span>
+              <div>mail.tu.ac.th/inbox</div>
+            </div>
+            <div class="browser-content">
+              <aside class="mail-list">
+                <button class="selected">บัญชีถูกระงับ</button>
+                <button>ตารางเรียนใหม่</button>
+                <button>ประกาศกิจกรรม</button>
+              </aside>
+              <article class="mail-view">
+                <div class="mail-toolbar"><span>Inbox</span><button class="ghost-btn compact" type="button">Archive</button></div>
+                <div class="scan-note">Extension is scanning email content inside webmail</div>
+                <h2>แจ้งเตือนบัญชีถูกระงับ กรุณายืนยันตัวตน</h2>
+                <p>กดยืนยันข้อมูลภายใน 24 ชั่วโมง มิฉะนั้นบัญชีจะถูกระงับทันที</p>
+                <a href="#">https://tu-secure-login.verify-now.com</a>
+              </article>
+              <aside class="extension-card">
+                <div class="extension-header">
+                  <strong>TIME Secure</strong>
+                  <span class="risk-badge bad">Phishing</span>
+                </div>
+                <div class="extension-score"><span>91</span><p>Risk Score</p></div>
+                <ul>
+                  <li>โดเมนคล้ายระบบ TU แต่ไม่ใช่โดเมนทางการ</li>
+                  <li>มีการขอ OTP และยืนยันตัวตน</li>
+                  <li>ใช้ข้อความเร่งด่วนภายใน 24 ชั่วโมง</li>
+                </ul>
+                <div class="extension-actions">
+                  <button class="primary-btn compact" type="button">Block Page</button>
+                  <button class="ghost-btn compact" type="button">Report Scam</button>
+                  <button class="ghost-btn compact" type="button">View Details</button>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" id="explanation">
+          <div class="explain-layout">
+            <div class="analysis-panel">
+              <div class="section-heading">
+                <p class="eyebrow">Decision Trace</p>
+                <h2>Result Explanation</h2>
+                <span>แสดงเหตุผลจาก feature layer ไปจนถึง risk scoring</span>
+              </div>
+              <div class="decision-trace" id="decisionTrace"></div>
+            </div>
+            <div class="result-panel large" id="explainResult"></div>
+          </div>
+        </section>
+
+        <section class="page" id="obfuscation">
+          <div class="tool-layout">
+            <div class="scan-input">
+              <div class="section-heading">
+                <p class="eyebrow">Technical Demo</p>
+                <h2>Obfuscation Detection Demo</h2>
+                <span>แสดงการ normalize ข้อความอำพรางก่อนส่งเข้า Feature & Risk Analyzer</span>
+              </div>
+              <textarea id="obfuscationText" aria-label="Obfuscated text" spellcheck="false">กรุณา l0gin เข้าระบบและส่ง 0TP ไปยัง ธนาคๅร ภายใน 24 ชั่วโมง</textarea>
+              <div class="toolbar">
+                <button class="primary-btn" id="runObfuscation" type="button">Run Analysis</button>
+              </div>
+            </div>
+            <div class="analysis-panel">
+              <div class="section-heading">
+                <p class="eyebrow">Normalization Output</p>
+                <h2>Detected Obfuscation</h2>
+              </div>
+              <div id="obfuscationResult"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

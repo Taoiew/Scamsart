@@ -1,0 +1,20 @@
+flowchart TD
+    A[User] --> B[Browser Extension<br/>Gmail / Outlook / LINE Web]
+
+    B --> C[Content Extractor<br/>Email Body / Subject / Sender / Links]
+    C --> D[Backend API]
+
+    D --> E[Preprocessing Service<br/>Text Cleaning / Thai Tokenization / Unicode Normalization]
+
+    E --> F[Feature & Risk Analyzer<br/>Obfuscation / URL Pattern / Suspicious Keywords]
+
+    F --> G[ML Inference Service<br/>TF-IDF + LR / WangchanBERTa / XLM-R]
+
+    G --> H[Risk Scoring Engine<br/>Prediction + Confidence + Risk Factors]
+
+    H --> I[Result API]
+    I --> J[Extension UI<br/>Safe / Suspicious / Phishing<br/>Risk Score + Detection Reasons]
+
+    H --> K[Logging & Feedback Database]
+    K --> L[Dataset Improvement & Model Retraining]
+    L --> G

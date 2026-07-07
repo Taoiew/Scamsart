@@ -1,0 +1,62 @@
+{
+  "version": "v3_improved",
+  "total_rows": 7000,
+  "label_distribution": {
+    "scam": 2600,
+    "suspicious": 1800,
+    "normal": 2600
+  },
+  "category_distribution": {
+    "tu_scam": 216,
+    "phishing": 659,
+    "otp_risk": 121,
+    "tu_general": 1027,
+    "otp": 272,
+    "tu_marketplace": 1064,
+    "fake_scholarship": 343,
+    "phishing_risk": 249,
+    "job_scam": 417,
+    "tu_job_real": 229,
+    "meeting": 196,
+    "marketplace_risk": 842,
+    "admin_real": 84,
+    "marketplace_scam": 277,
+    "refund_scam": 168,
+    "impersonation": 95,
+    "job_risk": 238,
+    "tu_scam_risk": 240,
+    "delivery_scam": 153,
+    "impersonation_risk": 110
+  },
+  "key_improvements": [
+    "hard negatives for money/bank/transfer contexts",
+    "fake scholarship phishing",
+    "job scam variants",
+    "marketplace scam and legitimate marketplace contrast",
+    "Thai-English mixed text",
+    "emoji/noise/typo variants",
+    "safe placeholder URLs and bank details"
+  ],
+  "recommended_use": "Train/validation/test for prototype scam detection; do not treat synthetic-only results as production performance.",
+  "columns": [
+    "id",
+    "text",
+    "label",
+    "category",
+    "source_type",
+    "risk_score_expected",
+    "language_style",
+    "platform",
+    "has_url",
+    "has_phone",
+    "has_bank",
+    "has_otp",
+    "has_money",
+    "has_urgency",
+    "has_reward",
+    "has_job",
+    "text_length",
+    "noise_type",
+    "expected_reason"
+  ]
+}
